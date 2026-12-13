@@ -1,7 +1,3 @@
-pefile
-capstone
-pyqt6
-graphviz
-pydot
-jinja2
-weasyprint
+capstone==5.0.7
+PyQt6>=6.5,<7
+yara-python==4.5.4

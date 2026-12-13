@@ -1,0 +1,3 @@
+JADX 1.5.2 (jadx-core and jadx-dex-input)
+https://github.com/skylot/jadx
+Apache License 2.0, see Apache-2.0.txt

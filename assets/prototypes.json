@@ -1,0 +1,6236 @@
+{
+ "AbortSystemShutdownA": [
+  "advapi32 sechost",
+  "BOOL",
+  "LPSTR lpMachineName",
+  "winreg.h"
+ ],
+ "AbortSystemShutdownW": [
+  "advapi32 sechost",
+  "BOOL",
+  "LPWSTR lpMachineName",
+  "winreg.h"
+ ],
+ "AcquireSRWLockExclusive": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PSRWLOCK SRWLock",
+  "synchapi.h"
+ ],
+ "AcquireSRWLockShared": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PSRWLOCK SRWLock",
+  "synchapi.h"
+ ],
+ "ActivateKeyboardLayout": [
+  "user32",
+  "BOOL",
+  "HKL hkl, UINT Flags",
+  "winuser.h"
+ ],
+ "AddClipboardFormatListener": [
+  "user32",
+  "BOOL",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "AddDllDirectory": [
+  "kernel32 kernelbase",
+  "DLL_DIRECTORY_COOKIE",
+  "PCWSTR NewDirectory",
+  "libloaderapi.h"
+ ],
+ "AddVectoredContinueHandler": [
+  "kernel32 kernelbase",
+  "PVOID",
+  "ULONG First, PVECTORED_EXCEPTION_HANDLER Handler",
+  "errhandlingapi.h"
+ ],
+ "AddVectoredExceptionHandler": [
+  "kernel32 kernelbase",
+  "PVOID",
+  "ULONG First, PVECTORED_EXCEPTION_HANDLER Handler",
+  "errhandlingapi.h"
+ ],
+ "AdjustWindowRect": [
+  "user32",
+  "BOOL",
+  "LPRECT lpRect, DWORD dwStyle, BOOL bMenu",
+  "winuser.h"
+ ],
+ "AdjustWindowRectEx": [
+  "user32",
+  "BOOL",
+  "LPRECT lpRect, DWORD dwStyle, BOOL bMenu, DWORD dwExStyle",
+  "winuser.h"
+ ],
+ "AdjustWindowRectExForDpi": [
+  "user32",
+  "BOOL",
+  "LPRECT lpRect, DWORD dwStyle, BOOL bMenu, DWORD dwExStyle, UINT dpi",
+  "winuser.h"
+ ],
+ "AllowSetForegroundWindow": [
+  "user32",
+  "BOOL",
+  "DWORD dwProcessId",
+  "winuser.h"
+ ],
+ "AnimateWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, DWORD dwTime, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "AnyPopup": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "AppendMenuA": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uFlags, UINT_PTR uIDNewItem, LPCSTR lpNewItem",
+  "winuser.h"
+ ],
+ "AppendMenuW": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uFlags, UINT_PTR uIDNewItem, LPCWSTR lpNewItem",
+  "winuser.h"
+ ],
+ "ApplyWindowAction": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, WINDOW_ACTION *pAction",
+  "winuser.h"
+ ],
+ "AreDpiAwarenessContextsEqual": [
+  "user32",
+  "BOOL",
+  "DPI_AWARENESS_CONTEXT dpiContextA, DPI_AWARENESS_CONTEXT dpiContextB",
+  "winuser.h"
+ ],
+ "AreFileApisANSI": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "",
+  "fileapi.h"
+ ],
+ "AreShortNamesEnabled": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Handle, BOOL* Enabled",
+  "fileapi.h"
+ ],
+ "ArrangeIconicWindows": [
+  "user32",
+  "UINT",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "AttachThreadInput": [
+  "user32",
+  "BOOL",
+  "DWORD idAttach, DWORD idAttachTo, BOOL fAttach",
+  "winuser.h"
+ ],
+ "BeginPaint": [
+  "user32",
+  "HDC",
+  "HWND hWnd, LPPAINTSTRUCT lpPaint",
+  "winuser.h"
+ ],
+ "BlockInput": [
+  "user32",
+  "BOOL",
+  "BOOL fBlockIt",
+  "winuser.h"
+ ],
+ "BringWindowToTop": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "CallWindowProcA": [
+  "user32",
+  "LRESULT",
+  "FARPROC lpPrevWndFunc, HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "CallWindowProcW": [
+  "user32",
+  "LRESULT",
+  "FARPROC lpPrevWndFunc, HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "CancelShutdown": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "CancelWaitableTimer": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hTimer",
+  "synchapi.h"
+ ],
+ "ChangeClipboardChain": [
+  "user32",
+  "BOOL",
+  "HWND hWndRemove, HWND hWndNewNext",
+  "winuser.h"
+ ],
+ "ChangeDisplaySettingsA": [
+  "user32",
+  "LONG",
+  "DEVMODEA* lpDevMode, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "ChangeDisplaySettingsExA": [
+  "user32",
+  "LONG",
+  "LPCSTR lpszDeviceName, DEVMODEA* lpDevMode, HWND hwnd, DWORD dwflags, LPVOID lParam",
+  "winuser.h"
+ ],
+ "ChangeDisplaySettingsExW": [
+  "user32",
+  "LONG",
+  "LPCWSTR lpszDeviceName, DEVMODEW* lpDevMode, HWND hwnd, DWORD dwflags, LPVOID lParam",
+  "winuser.h"
+ ],
+ "ChangeDisplaySettingsW": [
+  "user32",
+  "LONG",
+  "DEVMODEW* lpDevMode, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "ChangeMenuA": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT cmd, LPCSTR lpszNewItem, UINT cmdInsert, UINT flags",
+  "winuser.h"
+ ],
+ "ChangeMenuW": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT cmd, LPCWSTR lpszNewItem, UINT cmdInsert, UINT flags",
+  "winuser.h"
+ ],
+ "ChangeServiceConfig2A": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwInfoLevel, LPVOID lpInfo",
+  "winsvc.h"
+ ],
+ "ChangeServiceConfig2W": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwInfoLevel, LPVOID lpInfo",
+  "winsvc.h"
+ ],
+ "ChangeServiceConfigA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwServiceType, DWORD dwStartType, DWORD dwErrorControl, LPCSTR lpBinaryPathName, LPCSTR lpLoadOrderGroup, LPDWORD lpdwTagId, LPCSTR lpDependencies, LPCSTR lpServiceStartName, LPCSTR lpPassword, LPCSTR lpDisplayName",
+  "winsvc.h"
+ ],
+ "ChangeServiceConfigW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwServiceType, DWORD dwStartType, DWORD dwErrorControl, LPCWSTR lpBinaryPathName, LPCWSTR lpLoadOrderGroup, LPDWORD lpdwTagId, LPCWSTR lpDependencies, LPCWSTR lpServiceStartName, LPCWSTR lpPassword, LPCWSTR lpDisplayName",
+  "winsvc.h"
+ ],
+ "ChangeWindowMessageFilter": [
+  "user32",
+  "BOOL",
+  "UINT message, DWORD dwFlag",
+  "winuser.h"
+ ],
+ "CharLowerA": [
+  "user32",
+  "LPSTR",
+  "LPSTR lpsz",
+  "winuser.h"
+ ],
+ "CharLowerBuffA": [
+  "user32",
+  "DWORD",
+  "LPSTR lpsz, DWORD cchLength",
+  "winuser.h"
+ ],
+ "CharLowerBuffW": [
+  "user32",
+  "DWORD",
+  "LPWSTR lpsz, DWORD cchLength",
+  "winuser.h"
+ ],
+ "CharLowerW": [
+  "user32",
+  "LPWSTR",
+  "LPWSTR lpsz",
+  "winuser.h"
+ ],
+ "CharNextA": [
+  "user32",
+  "LPSTR",
+  "LPCSTR lpsz",
+  "winuser.h"
+ ],
+ "CharNextExA": [
+  "user32",
+  "LPSTR",
+  "WORD CodePage, LPCSTR lpCurrentChar, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "CharNextW": [
+  "user32",
+  "LPWSTR",
+  "LPCWSTR lpsz",
+  "winuser.h"
+ ],
+ "CharPrevA": [
+  "user32",
+  "LPSTR",
+  "LPCSTR lpszStart, LPCSTR lpszCurrent",
+  "winuser.h"
+ ],
+ "CharPrevExA": [
+  "user32",
+  "LPSTR",
+  "WORD CodePage, LPCSTR lpStart, LPCSTR lpCurrentChar, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "CharPrevW": [
+  "user32",
+  "LPWSTR",
+  "LPCWSTR lpszStart, LPCWSTR lpszCurrent",
+  "winuser.h"
+ ],
+ "CharToOemBuffA": [
+  "user32",
+  "BOOL",
+  "LPCSTR lpszSrc, LPSTR lpszDst, DWORD cchDstLength",
+  "winuser.h"
+ ],
+ "CharToOemBuffW": [
+  "user32",
+  "BOOL",
+  "LPCWSTR lpszSrc, LPSTR lpszDst, DWORD cchDstLength",
+  "winuser.h"
+ ],
+ "CharUpperA": [
+  "user32",
+  "LPSTR",
+  "LPSTR lpsz",
+  "winuser.h"
+ ],
+ "CharUpperBuffA": [
+  "user32",
+  "DWORD",
+  "LPSTR lpsz, DWORD cchLength",
+  "winuser.h"
+ ],
+ "CharUpperBuffW": [
+  "user32",
+  "DWORD",
+  "LPWSTR lpsz, DWORD cchLength",
+  "winuser.h"
+ ],
+ "CharUpperW": [
+  "user32",
+  "LPWSTR",
+  "LPWSTR lpsz",
+  "winuser.h"
+ ],
+ "CheckForHiberboot": [
+  "advapi32 sechost",
+  "DWORD",
+  "PBOOLEAN pHiberboot, BOOLEAN bClearFlag",
+  "winreg.h"
+ ],
+ "CheckMenuItem": [
+  "user32",
+  "DWORD",
+  "HMENU hMenu, UINT uIDCheckItem, UINT uCheck",
+  "winuser.h"
+ ],
+ "CheckMenuRadioItem": [
+  "user32",
+  "BOOL",
+  "HMENU hmenu, UINT first, UINT last, UINT check, UINT flags",
+  "winuser.h"
+ ],
+ "ChildWindowFromPoint": [
+  "user32",
+  "HWND",
+  "HWND hWndParent, POINT Point",
+  "winuser.h"
+ ],
+ "ChildWindowFromPointEx": [
+  "user32",
+  "HWND",
+  "HWND hwnd, POINT pt, UINT flags",
+  "winuser.h"
+ ],
+ "ClientToScreen": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "ClipCursor": [
+  "user32",
+  "BOOL",
+  "CONST RECT *lpRect",
+  "winuser.h"
+ ],
+ "CloseClipboard": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "CloseDesktop": [
+  "user32",
+  "BOOL",
+  "HDESK hDesktop",
+  "winuser.h"
+ ],
+ "CloseGestureInfoHandle": [
+  "user32",
+  "BOOL",
+  "HGESTUREINFO hGestureInfo",
+  "winuser.h"
+ ],
+ "CloseHandle": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hObject",
+  "handleapi.h"
+ ],
+ "CloseServiceHandle": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCObject",
+  "winsvc.h"
+ ],
+ "CloseTouchInputHandle": [
+  "user32",
+  "BOOL",
+  "HTOUCHINPUT hTouchInput",
+  "winuser.h"
+ ],
+ "CloseWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "CloseWindowStation": [
+  "user32",
+  "BOOL",
+  "HWINSTA hWinSta",
+  "winuser.h"
+ ],
+ "CompareFileTime": [
+  "kernel32 kernelbase",
+  "LONG",
+  "CONST FILETIME* lpFileTime1, CONST FILETIME* lpFileTime2",
+  "fileapi.h"
+ ],
+ "CompareObjectHandles": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFirstObjectHandle, HANDLE hSecondObjectHandle",
+  "handleapi.h"
+ ],
+ "ControlService": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwControl, LPSERVICE_STATUS lpServiceStatus",
+  "winsvc.h"
+ ],
+ "ControlServiceExA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwControl, DWORD dwInfoLevel, PVOID pControlParams",
+  "winsvc.h"
+ ],
+ "ControlServiceExW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwControl, DWORD dwInfoLevel, PVOID pControlParams",
+  "winsvc.h"
+ ],
+ "ConvertPrimaryPointerToMouseDrag": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "ConvertToInterceptWindow": [
+  "user32",
+  "BOOL",
+  "HWND topLevelWindow",
+  "winuser.h"
+ ],
+ "CopyCursor": [
+  "user32",
+  "HCURSOR",
+  "HCURSOR hCursor",
+  "winuser.h"
+ ],
+ "CopyIcon": [
+  "user32",
+  "HICON",
+  "HICON hIcon",
+  "winuser.h"
+ ],
+ "CopyRect": [
+  "user32",
+  "BOOL",
+  "LPRECT lprcDst, CONST RECT *lprcSrc",
+  "winuser.h"
+ ],
+ "CreateDesktopA": [
+  "user32",
+  "HDESK",
+  "LPCSTR lpszDesktop, LPCSTR lpszDevice, DEVMODEA* pDevmode, DWORD dwFlags, ACCESS_MASK dwDesiredAccess, LPSECURITY_ATTRIBUTES lpsa",
+  "winuser.h"
+ ],
+ "CreateDesktopExA": [
+  "user32",
+  "HDESK",
+  "LPCSTR lpszDesktop, LPCSTR lpszDevice, DEVMODEA* pDevmode, DWORD dwFlags, ACCESS_MASK dwDesiredAccess, LPSECURITY_ATTRIBUTES lpsa, ULONG ulHeapSize, PVOID pvoid",
+  "winuser.h"
+ ],
+ "CreateDesktopExW": [
+  "user32",
+  "HDESK",
+  "LPCWSTR lpszDesktop, LPCWSTR lpszDevice, DEVMODEW* pDevmode, DWORD dwFlags, ACCESS_MASK dwDesiredAccess, LPSECURITY_ATTRIBUTES lpsa, ULONG ulHeapSize, PVOID pvoid",
+  "winuser.h"
+ ],
+ "CreateDesktopW": [
+  "user32",
+  "HDESK",
+  "LPCWSTR lpszDesktop, LPCWSTR lpszDevice, DEVMODEW* pDevmode, DWORD dwFlags, ACCESS_MASK dwDesiredAccess, LPSECURITY_ATTRIBUTES lpsa",
+  "winuser.h"
+ ],
+ "CreateDialogIndirectParamA": [
+  "user32",
+  "HWND",
+  "HINSTANCE hInstance, LPCDLGTEMPLATEA lpTemplate, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam",
+  "winuser.h"
+ ],
+ "CreateDialogIndirectParamW": [
+  "user32",
+  "HWND",
+  "HINSTANCE hInstance, LPCDLGTEMPLATEW lpTemplate, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam",
+  "winuser.h"
+ ],
+ "CreateDialogParamA": [
+  "user32",
+  "HWND",
+  "HINSTANCE hInstance, LPCSTR lpTemplateName, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam",
+  "winuser.h"
+ ],
+ "CreateDialogParamW": [
+  "user32",
+  "HWND",
+  "HINSTANCE hInstance, LPCWSTR lpTemplateName, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam",
+  "winuser.h"
+ ],
+ "CreateDirectory2A": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCSTR lpPathName, DWORD dwDesiredAccess, DWORD dwShareMode, DIRECTORY_FLAGS DirectoryFlags, LPSECURITY_ATTRIBUTES lpSecurityAttributes",
+  "fileapi.h"
+ ],
+ "CreateDirectory2W": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCWSTR lpPathName, DWORD dwDesiredAccess, DWORD dwShareMode, DIRECTORY_FLAGS DirectoryFlags, LPSECURITY_ATTRIBUTES lpSecurityAttributes",
+  "fileapi.h"
+ ],
+ "CreateDirectoryA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpPathName, LPSECURITY_ATTRIBUTES lpSecurityAttributes",
+  "fileapi.h"
+ ],
+ "CreateDirectoryW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpPathName, LPSECURITY_ATTRIBUTES lpSecurityAttributes",
+  "fileapi.h"
+ ],
+ "CreateEventA": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpEventAttributes, BOOL bManualReset, BOOL bInitialState, LPCSTR lpName",
+  "synchapi.h"
+ ],
+ "CreateEventExA": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpEventAttributes, LPCSTR lpName, DWORD dwFlags, DWORD dwDesiredAccess",
+  "synchapi.h"
+ ],
+ "CreateEventExW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpEventAttributes, LPCWSTR lpName, DWORD dwFlags, DWORD dwDesiredAccess",
+  "synchapi.h"
+ ],
+ "CreateEventW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpEventAttributes, BOOL bManualReset, BOOL bInitialState, LPCWSTR lpName",
+  "synchapi.h"
+ ],
+ "CreateFile2": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCWSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, DWORD dwCreationDisposition, LPCREATEFILE2_EXTENDED_PARAMETERS pCreateExParams",
+  "fileapi.h"
+ ],
+ "CreateFile3": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCWSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, DWORD dwCreationDisposition, LPCREATEFILE3_EXTENDED_PARAMETERS pCreateExParams",
+  "fileapi.h"
+ ],
+ "CreateFileA": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURITY_ATTRIBUTES lpSecurityAttributes, DWORD dwCreationDisposition, DWORD dwFlagsAndAttributes, HANDLE hTemplateFile",
+  "fileapi.h"
+ ],
+ "CreateFileW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCWSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURITY_ATTRIBUTES lpSecurityAttributes, DWORD dwCreationDisposition, DWORD dwFlagsAndAttributes, HANDLE hTemplateFile",
+  "fileapi.h"
+ ],
+ "CreateIconFromResource": [
+  "user32",
+  "HICON",
+  "PBYTE presbits, DWORD dwResSize, BOOL fIcon, DWORD dwVer",
+  "winuser.h"
+ ],
+ "CreateIconIndirect": [
+  "user32",
+  "HICON",
+  "PICONINFO piconinfo",
+  "winuser.h"
+ ],
+ "CreateMenu": [
+  "user32",
+  "HMENU",
+  "",
+  "winuser.h"
+ ],
+ "CreateMutexA": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpMutexAttributes, BOOL bInitialOwner, LPCSTR lpName",
+  "synchapi.h"
+ ],
+ "CreateMutexExA": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpMutexAttributes, LPCSTR lpName, DWORD dwFlags, DWORD dwDesiredAccess",
+  "synchapi.h"
+ ],
+ "CreateMutexExW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpMutexAttributes, LPCWSTR lpName, DWORD dwFlags, DWORD dwDesiredAccess",
+  "synchapi.h"
+ ],
+ "CreateMutexW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpMutexAttributes, BOOL bInitialOwner, LPCWSTR lpName",
+  "synchapi.h"
+ ],
+ "CreatePopupMenu": [
+  "user32",
+  "HMENU",
+  "",
+  "winuser.h"
+ ],
+ "CreateProcessA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpApplicationName, LPSTR lpCommandLine, LPSECURITY_ATTRIBUTES lpProcessAttributes, LPSECURITY_ATTRIBUTES lpThreadAttributes, BOOL bInheritHandles, DWORD dwCreationFlags, LPVOID lpEnvironment, LPCSTR lpCurrentDirectory, LPSTARTUPINFOA lpStartupInfo, LPPROCESS_INFORMATION lpProcessInformation",
+  "processthreadsapi.h"
+ ],
+ "CreateProcessAsUserA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hToken, LPCSTR lpApplicationName, LPSTR lpCommandLine, LPSECURITY_ATTRIBUTES lpProcessAttributes, LPSECURITY_ATTRIBUTES lpThreadAttributes, BOOL bInheritHandles, DWORD dwCreationFlags, LPVOID lpEnvironment, LPCSTR lpCurrentDirectory, LPSTARTUPINFOA lpStartupInfo, LPPROCESS_INFORMATION lpProcessInformation",
+  "processthreadsapi.h"
+ ],
+ "CreateProcessAsUserW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hToken, LPCWSTR lpApplicationName, LPWSTR lpCommandLine, LPSECURITY_ATTRIBUTES lpProcessAttributes, LPSECURITY_ATTRIBUTES lpThreadAttributes, BOOL bInheritHandles, DWORD dwCreationFlags, LPVOID lpEnvironment, LPCWSTR lpCurrentDirectory, LPSTARTUPINFOW lpStartupInfo, LPPROCESS_INFORMATION lpProcessInformation",
+  "processthreadsapi.h"
+ ],
+ "CreateProcessW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpApplicationName, LPWSTR lpCommandLine, LPSECURITY_ATTRIBUTES lpProcessAttributes, LPSECURITY_ATTRIBUTES lpThreadAttributes, BOOL bInheritHandles, DWORD dwCreationFlags, LPVOID lpEnvironment, LPCWSTR lpCurrentDirectory, LPSTARTUPINFOW lpStartupInfo, LPPROCESS_INFORMATION lpProcessInformation",
+  "processthreadsapi.h"
+ ],
+ "CreateRemoteThread": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "HANDLE hProcess, LPSECURITY_ATTRIBUTES lpThreadAttributes, SIZE_T dwStackSize, LPTHREAD_START_ROUTINE lpStartAddress, LPVOID lpParameter, DWORD dwCreationFlags, LPDWORD lpThreadId",
+  "processthreadsapi.h"
+ ],
+ "CreateRemoteThreadEx": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "HANDLE hProcess, LPSECURITY_ATTRIBUTES lpThreadAttributes, SIZE_T dwStackSize, LPTHREAD_START_ROUTINE lpStartAddress, LPVOID lpParameter, DWORD dwCreationFlags, LPPROC_THREAD_ATTRIBUTE_LIST lpAttributeList, LPDWORD lpThreadId",
+  "processthreadsapi.h"
+ ],
+ "CreateSemaphoreExW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpSemaphoreAttributes, LONG lInitialCount, LONG lMaximumCount, LPCWSTR lpName, DWORD dwFlags, DWORD dwDesiredAccess",
+  "synchapi.h"
+ ],
+ "CreateSemaphoreW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpSemaphoreAttributes, LONG lInitialCount, LONG lMaximumCount, LPCWSTR lpName",
+  "synchapi.h"
+ ],
+ "CreateServiceA": [
+  "advapi32 sechost",
+  "SC_HANDLE",
+  "SC_HANDLE hSCManager, LPCSTR lpServiceName, LPCSTR lpDisplayName, DWORD dwDesiredAccess, DWORD dwServiceType, DWORD dwStartType, DWORD dwErrorControl, LPCSTR lpBinaryPathName, LPCSTR lpLoadOrderGroup, LPDWORD lpdwTagId, LPCSTR lpDependencies, LPCSTR lpServiceStartName, LPCSTR lpPassword",
+  "winsvc.h"
+ ],
+ "CreateServiceW": [
+  "advapi32 sechost",
+  "SC_HANDLE",
+  "SC_HANDLE hSCManager, LPCWSTR lpServiceName, LPCWSTR lpDisplayName, DWORD dwDesiredAccess, DWORD dwServiceType, DWORD dwStartType, DWORD dwErrorControl, LPCWSTR lpBinaryPathName, LPCWSTR lpLoadOrderGroup, LPDWORD lpdwTagId, LPCWSTR lpDependencies, LPCWSTR lpServiceStartName, LPCWSTR lpPassword",
+  "winsvc.h"
+ ],
+ "CreateSyntheticPointerDevice": [
+  "user32",
+  "HSYNTHETICPOINTERDEVICE",
+  "POINTER_INPUT_TYPE pointerType, ULONG maxCount, POINTER_FEEDBACK_MODE mode",
+  "winuser.h"
+ ],
+ "CreateWaitableTimerExW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpTimerAttributes, LPCWSTR lpTimerName, DWORD dwFlags, DWORD dwDesiredAccess",
+  "synchapi.h"
+ ],
+ "CreateWaitableTimerW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPSECURITY_ATTRIBUTES lpTimerAttributes, BOOL bManualReset, LPCWSTR lpTimerName",
+  "synchapi.h"
+ ],
+ "CreateWindowStationA": [
+  "user32",
+  "HWINSTA",
+  "LPCSTR lpwinsta, DWORD dwFlags, ACCESS_MASK dwDesiredAccess, LPSECURITY_ATTRIBUTES lpsa",
+  "winuser.h"
+ ],
+ "CreateWindowStationW": [
+  "user32",
+  "HWINSTA",
+  "LPCWSTR lpwinsta, DWORD dwFlags, ACCESS_MASK dwDesiredAccess, LPSECURITY_ATTRIBUTES lpsa",
+  "winuser.h"
+ ],
+ "DefFrameProcA": [
+  "user32",
+  "LRESULT",
+  "HWND hWnd, HWND hWndMDIClient, UINT uMsg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "DefFrameProcW": [
+  "user32",
+  "LRESULT",
+  "HWND hWnd, HWND hWndMDIClient, UINT uMsg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "DefRawInputProc": [
+  "user32",
+  "LRESULT",
+  "PRAWINPUT* paRawInput, INT nInput, UINT cbSizeHeader",
+  "winuser.h"
+ ],
+ "DefineDosDeviceW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwFlags, LPCWSTR lpDeviceName, LPCWSTR lpTargetPath",
+  "fileapi.h"
+ ],
+ "DeleteCriticalSection": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPCRITICAL_SECTION lpCriticalSection",
+  "synchapi.h"
+ ],
+ "DeleteFile2A": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpFileName, DWORD Flags",
+  "fileapi.h"
+ ],
+ "DeleteFile2W": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpFileName, DWORD Flags",
+  "fileapi.h"
+ ],
+ "DeleteFileA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpFileName",
+  "fileapi.h"
+ ],
+ "DeleteFileW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpFileName",
+  "fileapi.h"
+ ],
+ "DeleteMenu": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uPosition, UINT uFlags",
+  "winuser.h"
+ ],
+ "DeleteProcThreadAttributeList": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPPROC_THREAD_ATTRIBUTE_LIST lpAttributeList",
+  "processthreadsapi.h"
+ ],
+ "DeleteService": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService",
+  "winsvc.h"
+ ],
+ "DeleteSynchronizationBarrier": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPSYNCHRONIZATION_BARRIER lpBarrier",
+  "synchapi.h"
+ ],
+ "DeleteVolumeMountPointW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpszVolumeMountPoint",
+  "fileapi.h"
+ ],
+ "DeregisterShellHookWindow": [
+  "user32",
+  "BOOL",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "DestroyAcceleratorTable": [
+  "user32",
+  "BOOL",
+  "HACCEL hAccel",
+  "winuser.h"
+ ],
+ "DestroyCaret": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "DestroyCursor": [
+  "user32",
+  "BOOL",
+  "HCURSOR hCursor",
+  "winuser.h"
+ ],
+ "DestroyIcon": [
+  "user32",
+  "BOOL",
+  "HICON hIcon",
+  "winuser.h"
+ ],
+ "DestroyMenu": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu",
+  "winuser.h"
+ ],
+ "DestroySyntheticPointerDevice": [
+  "user32",
+  "VOID",
+  "HSYNTHETICPOINTERDEVICE device",
+  "winuser.h"
+ ],
+ "DestroyWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "DialogBoxIndirectParamA": [
+  "user32",
+  "INT_PTR",
+  "HINSTANCE hInstance, LPCDLGTEMPLATEA hDialogTemplate, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam",
+  "winuser.h"
+ ],
+ "DialogBoxIndirectParamW": [
+  "user32",
+  "INT_PTR",
+  "HINSTANCE hInstance, LPCDLGTEMPLATEW hDialogTemplate, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam",
+  "winuser.h"
+ ],
+ "DialogBoxParamA": [
+  "user32",
+  "INT_PTR",
+  "HINSTANCE hInstance, LPCSTR lpTemplateName, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam",
+  "winuser.h"
+ ],
+ "DialogBoxParamW": [
+  "user32",
+  "INT_PTR",
+  "HINSTANCE hInstance, LPCWSTR lpTemplateName, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam",
+  "winuser.h"
+ ],
+ "DisableProcessWindowsGhosting": [
+  "user32",
+  "VOID",
+  "",
+  "winuser.h"
+ ],
+ "DisableThreadLibraryCalls": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hLibModule",
+  "libloaderapi.h"
+ ],
+ "DispatchMessageA": [
+  "user32",
+  "LRESULT",
+  "CONST MSG *lpMsg",
+  "winuser.h"
+ ],
+ "DispatchMessageW": [
+  "user32",
+  "LRESULT",
+  "CONST MSG *lpMsg",
+  "winuser.h"
+ ],
+ "DisplayConfigGetDeviceInfo": [
+  "user32",
+  "LONG",
+  "DISPLAYCONFIG_DEVICE_INFO_HEADER* requestPacket",
+  "winuser.h"
+ ],
+ "DisplayConfigSetDeviceInfo": [
+  "user32",
+  "LONG",
+  "DISPLAYCONFIG_DEVICE_INFO_HEADER* setPacket",
+  "winuser.h"
+ ],
+ "DnsHostnameToComputerNameExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR Hostname, LPWSTR ComputerName, LPDWORD nSize",
+  "sysinfoapi.h"
+ ],
+ "DragDetect": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, POINT pt",
+  "winuser.h"
+ ],
+ "DragObject": [
+  "user32",
+  "DWORD",
+  "HWND hwndParent, HWND hwndFrom, UINT fmt, ULONG_PTR data, HCURSOR hcur",
+  "winuser.h"
+ ],
+ "DrawEdge": [
+  "user32",
+  "BOOL",
+  "HDC hdc, LPRECT qrc, UINT edge, UINT grfFlags",
+  "winuser.h"
+ ],
+ "DrawFrameControl": [
+  "user32",
+  "BOOL",
+  "HDC hdc, LPRECT lprc, UINT uType, UINT uState",
+  "winuser.h"
+ ],
+ "DrawMenuBar": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "DuplicateHandle": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hSourceProcessHandle, HANDLE hSourceHandle, HANDLE hTargetProcessHandle, LPHANDLE lpTargetHandle, DWORD dwDesiredAccess, BOOL bInheritHandle, DWORD dwOptions",
+  "handleapi.h"
+ ],
+ "EmptyClipboard": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "EnableMenuItem": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uIDEnableItem, UINT uEnable",
+  "winuser.h"
+ ],
+ "EnableMouseInPointer": [
+  "user32",
+  "BOOL",
+  "BOOL fEnable",
+  "winuser.h"
+ ],
+ "EnableMouseInPointerForThread": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "EnableNonClientDpiScaling": [
+  "user32",
+  "BOOL",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "EnableScrollBar": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, UINT wSBflags, UINT wArrows",
+  "winuser.h"
+ ],
+ "EnableWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, BOOL bEnable",
+  "winuser.h"
+ ],
+ "EndDeferWindowPos": [
+  "user32",
+  "BOOL",
+  "HDWP hWinPosInfo",
+  "winuser.h"
+ ],
+ "EndDialog": [
+  "user32",
+  "BOOL",
+  "HWND hDlg, INT_PTR nResult",
+  "winuser.h"
+ ],
+ "EndMenu": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "EndPaint": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, CONST PAINTSTRUCT *lpPaint",
+  "winuser.h"
+ ],
+ "EndTask": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, BOOL fShutDown, BOOL fForce",
+  "winuser.h"
+ ],
+ "EnterCriticalSection": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPCRITICAL_SECTION lpCriticalSection",
+  "synchapi.h"
+ ],
+ "EnterMoveSizeLoop": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, POINT ptCursor, MOVESIZE_OPERATION moveSizeCode",
+  "winuser.h"
+ ],
+ "EnterSynchronizationBarrier": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPSYNCHRONIZATION_BARRIER lpBarrier, DWORD dwFlags",
+  "synchapi.h"
+ ],
+ "EnumChildWindows": [
+  "user32",
+  "BOOL",
+  "HWND hWndParent, WNDENUMPROC lpEnumFunc, LPARAM lParam",
+  "winuser.h"
+ ],
+ "EnumClipboardFormats": [
+  "user32",
+  "UINT",
+  "UINT format",
+  "winuser.h"
+ ],
+ "EnumDependentServicesA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwServiceState, LPENUM_SERVICE_STATUSA lpServices, DWORD cbBufSize, LPDWORD pcbBytesNeeded, LPDWORD lpServicesReturned",
+  "winsvc.h"
+ ],
+ "EnumDependentServicesW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwServiceState, LPENUM_SERVICE_STATUSW lpServices, DWORD cbBufSize, LPDWORD pcbBytesNeeded, LPDWORD lpServicesReturned",
+  "winsvc.h"
+ ],
+ "EnumDesktopWindows": [
+  "user32",
+  "BOOL",
+  "HDESK hDesktop, WNDENUMPROC lpfn, LPARAM lParam",
+  "winuser.h"
+ ],
+ "EnumDesktopsA": [
+  "user32",
+  "BOOL",
+  "HWINSTA hwinsta, DESKTOPENUMPROCA lpEnumFunc, LPARAM lParam",
+  "winuser.h"
+ ],
+ "EnumDesktopsW": [
+  "user32",
+  "BOOL",
+  "HWINSTA hwinsta, DESKTOPENUMPROCW lpEnumFunc, LPARAM lParam",
+  "winuser.h"
+ ],
+ "EnumDisplayDevicesA": [
+  "user32",
+  "BOOL",
+  "LPCSTR lpDevice, DWORD iDevNum, PDISPLAY_DEVICEA lpDisplayDevice, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "EnumDisplayDevicesW": [
+  "user32",
+  "BOOL",
+  "LPCWSTR lpDevice, DWORD iDevNum, PDISPLAY_DEVICEW lpDisplayDevice, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "EnumDisplayMonitors": [
+  "user32",
+  "BOOL",
+  "HDC hdc, LPCRECT lprcClip, MONITORENUMPROC lpfnEnum, LPARAM dwData",
+  "winuser.h"
+ ],
+ "EnumDisplaySettingsA": [
+  "user32",
+  "BOOL",
+  "LPCSTR lpszDeviceName, DWORD iModeNum, DEVMODEA* lpDevMode",
+  "winuser.h"
+ ],
+ "EnumDisplaySettingsExA": [
+  "user32",
+  "BOOL",
+  "LPCSTR lpszDeviceName, DWORD iModeNum, DEVMODEA* lpDevMode, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "EnumDisplaySettingsExW": [
+  "user32",
+  "BOOL",
+  "LPCWSTR lpszDeviceName, DWORD iModeNum, DEVMODEW* lpDevMode, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "EnumDisplaySettingsW": [
+  "user32",
+  "BOOL",
+  "LPCWSTR lpszDeviceName, DWORD iModeNum, DEVMODEW* lpDevMode",
+  "winuser.h"
+ ],
+ "EnumDynamicTimeZoneInformation": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "CONST DWORD dwIndex, PDYNAMIC_TIME_ZONE_INFORMATION lpTimeZoneInformation",
+  "timezoneapi.h"
+ ],
+ "EnumResourceLanguagesExA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hModule, LPCSTR lpType, LPCSTR lpName, ENUMRESLANGPROCA lpEnumFunc, LONG_PTR lParam, DWORD dwFlags, LANGID LangId",
+  "libloaderapi.h"
+ ],
+ "EnumResourceLanguagesExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hModule, LPCWSTR lpType, LPCWSTR lpName, ENUMRESLANGPROCW lpEnumFunc, LONG_PTR lParam, DWORD dwFlags, LANGID LangId",
+  "libloaderapi.h"
+ ],
+ "EnumResourceNamesA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hModule, LPCSTR lpType, ENUMRESNAMEPROCA lpEnumFunc, LONG_PTR lParam",
+  "libloaderapi.h"
+ ],
+ "EnumResourceNamesExA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hModule, LPCSTR lpType, ENUMRESNAMEPROCA lpEnumFunc, LONG_PTR lParam, DWORD dwFlags, LANGID LangId",
+  "libloaderapi.h"
+ ],
+ "EnumResourceNamesExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hModule, LPCWSTR lpType, ENUMRESNAMEPROCW lpEnumFunc, LONG_PTR lParam, DWORD dwFlags, LANGID LangId",
+  "libloaderapi.h"
+ ],
+ "EnumResourceNamesW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hModule, LPCWSTR lpType, ENUMRESNAMEPROCW lpEnumFunc, LONG_PTR lParam",
+  "libloaderapi.h"
+ ],
+ "EnumResourceTypesExA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hModule, ENUMRESTYPEPROCA lpEnumFunc, LONG_PTR lParam, DWORD dwFlags, LANGID LangId",
+  "libloaderapi.h"
+ ],
+ "EnumResourceTypesExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hModule, ENUMRESTYPEPROCW lpEnumFunc, LONG_PTR lParam, DWORD dwFlags, LANGID LangId",
+  "libloaderapi.h"
+ ],
+ "EnumServicesStatusA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, DWORD dwServiceType, DWORD dwServiceState, LPENUM_SERVICE_STATUSA lpServices, DWORD cbBufSize, LPDWORD pcbBytesNeeded, LPDWORD lpServicesReturned, LPDWORD lpResumeHandle",
+  "winsvc.h"
+ ],
+ "EnumServicesStatusExA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, SC_ENUM_TYPE InfoLevel, DWORD dwServiceType, DWORD dwServiceState, LPBYTE lpServices, DWORD cbBufSize, LPDWORD pcbBytesNeeded, LPDWORD lpServicesReturned, LPDWORD lpResumeHandle, LPCSTR pszGroupName",
+  "winsvc.h"
+ ],
+ "EnumServicesStatusExW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, SC_ENUM_TYPE InfoLevel, DWORD dwServiceType, DWORD dwServiceState, LPBYTE lpServices, DWORD cbBufSize, LPDWORD pcbBytesNeeded, LPDWORD lpServicesReturned, LPDWORD lpResumeHandle, LPCWSTR pszGroupName",
+  "winsvc.h"
+ ],
+ "EnumServicesStatusW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, DWORD dwServiceType, DWORD dwServiceState, LPENUM_SERVICE_STATUSW lpServices, DWORD cbBufSize, LPDWORD pcbBytesNeeded, LPDWORD lpServicesReturned, LPDWORD lpResumeHandle",
+  "winsvc.h"
+ ],
+ "EnumSystemFirmwareTables": [
+  "kernel32 kernelbase",
+  "UINT",
+  "DWORD FirmwareTableProviderSignature, PVOID pFirmwareTableEnumBuffer, DWORD BufferSize",
+  "sysinfoapi.h"
+ ],
+ "EnumThreadWindows": [
+  "user32",
+  "BOOL",
+  "DWORD dwThreadId, WNDENUMPROC lpfn, LPARAM lParam",
+  "winuser.h"
+ ],
+ "EnumWindowStationsA": [
+  "user32",
+  "BOOL",
+  "WINSTAENUMPROCA lpEnumFunc, LPARAM lParam",
+  "winuser.h"
+ ],
+ "EnumWindowStationsW": [
+  "user32",
+  "BOOL",
+  "WINSTAENUMPROCW lpEnumFunc, LPARAM lParam",
+  "winuser.h"
+ ],
+ "EnumWindows": [
+  "user32",
+  "BOOL",
+  "WNDENUMPROC lpEnumFunc, LPARAM lParam",
+  "winuser.h"
+ ],
+ "EqualRect": [
+  "user32",
+  "BOOL",
+  "CONST RECT *lprc1, CONST RECT *lprc2",
+  "winuser.h"
+ ],
+ "EvaluateProximityToPolygon": [
+  "user32",
+  "BOOL",
+  "UINT32 numVertices, const POINT *controlPolygon, const TOUCH_HIT_TESTING_INPUT *pHitTestingInput, TOUCH_HIT_TESTING_PROXIMITY_EVALUATION *pProximityEval",
+  "winuser.h"
+ ],
+ "EvaluateProximityToRect": [
+  "user32",
+  "BOOL",
+  "const RECT *controlBoundingBox, const TOUCH_HIT_TESTING_INPUT *pHitTestingInput, TOUCH_HIT_TESTING_PROXIMITY_EVALUATION *pProximityEval",
+  "winuser.h"
+ ],
+ "ExitProcess": [
+  "kernel32 kernelbase",
+  "VOID",
+  "UINT uExitCode",
+  "processthreadsapi.h"
+ ],
+ "ExitThread": [
+  "kernel32 kernelbase",
+  "VOID",
+  "DWORD dwExitCode",
+  "processthreadsapi.h"
+ ],
+ "ExitWindowsEx": [
+  "user32",
+  "BOOL",
+  "UINT uFlags, DWORD dwReason",
+  "winuser.h"
+ ],
+ "ExpandEnvironmentStringsA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCSTR lpSrc, LPSTR lpDst, DWORD nSize",
+  "processenv.h"
+ ],
+ "ExpandEnvironmentStringsW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpSrc, LPWSTR lpDst, DWORD nSize",
+  "processenv.h"
+ ],
+ "FatalAppExitA": [
+  "kernel32 kernelbase",
+  "VOID",
+  "UINT uAction, LPCSTR lpMessageText",
+  "errhandlingapi.h"
+ ],
+ "FatalAppExitW": [
+  "kernel32 kernelbase",
+  "VOID",
+  "UINT uAction, LPCWSTR lpMessageText",
+  "errhandlingapi.h"
+ ],
+ "FileTimeToLocalFileTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST FILETIME* lpFileTime, LPFILETIME lpLocalFileTime",
+  "fileapi.h"
+ ],
+ "FileTimeToSystemTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST FILETIME* lpFileTime, LPSYSTEMTIME lpSystemTime",
+  "timezoneapi.h"
+ ],
+ "FindClose": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFindFile",
+  "fileapi.h"
+ ],
+ "FindCloseChangeNotification": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hChangeHandle",
+  "fileapi.h"
+ ],
+ "FindFirstChangeNotificationA": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCSTR lpPathName, BOOL bWatchSubtree, DWORD dwNotifyFilter",
+  "fileapi.h"
+ ],
+ "FindFirstChangeNotificationW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCWSTR lpPathName, BOOL bWatchSubtree, DWORD dwNotifyFilter",
+  "fileapi.h"
+ ],
+ "FindFirstFileA": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCSTR lpFileName, LPWIN32_FIND_DATAA lpFindFileData",
+  "fileapi.h"
+ ],
+ "FindFirstFileNameW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCWSTR lpFileName, DWORD dwFlags, LPDWORD StringLength, PWSTR LinkName",
+  "fileapi.h"
+ ],
+ "FindFirstFileW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPCWSTR lpFileName, LPWIN32_FIND_DATAW lpFindFileData",
+  "fileapi.h"
+ ],
+ "FindFirstVolumeW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "LPWSTR lpszVolumeName, DWORD cchBufferLength",
+  "fileapi.h"
+ ],
+ "FindNextChangeNotification": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hChangeHandle",
+  "fileapi.h"
+ ],
+ "FindNextFileA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFindFile, LPWIN32_FIND_DATAA lpFindFileData",
+  "fileapi.h"
+ ],
+ "FindNextFileNameW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFindStream, LPDWORD StringLength, PWSTR LinkName",
+  "fileapi.h"
+ ],
+ "FindNextFileW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFindFile, LPWIN32_FIND_DATAW lpFindFileData",
+  "fileapi.h"
+ ],
+ "FindNextVolumeW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFindVolume, LPWSTR lpszVolumeName, DWORD cchBufferLength",
+  "fileapi.h"
+ ],
+ "FindResourceExW": [
+  "kernel32 kernelbase",
+  "HRSRC",
+  "HMODULE hModule, LPCWSTR lpType, LPCWSTR lpName, WORD wLanguage",
+  "libloaderapi.h"
+ ],
+ "FindResourceW": [
+  "kernel32 kernelbase",
+  "HRSRC",
+  "HMODULE hModule, LPCWSTR lpName, LPCWSTR lpType",
+  "libloaderapi.h"
+ ],
+ "FindVolumeClose": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFindVolume",
+  "fileapi.h"
+ ],
+ "FindWindowA": [
+  "user32",
+  "HWND",
+  "LPCSTR lpClassName, LPCSTR lpWindowName",
+  "winuser.h"
+ ],
+ "FindWindowExA": [
+  "user32",
+  "HWND",
+  "HWND hWndParent, HWND hWndChildAfter, LPCSTR lpszClass, LPCSTR lpszWindow",
+  "winuser.h"
+ ],
+ "FindWindowExW": [
+  "user32",
+  "HWND",
+  "HWND hWndParent, HWND hWndChildAfter, LPCWSTR lpszClass, LPCWSTR lpszWindow",
+  "winuser.h"
+ ],
+ "FindWindowW": [
+  "user32",
+  "HWND",
+  "LPCWSTR lpClassName, LPCWSTR lpWindowName",
+  "winuser.h"
+ ],
+ "FlashWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, BOOL bInvert",
+  "winuser.h"
+ ],
+ "FlashWindowEx": [
+  "user32",
+  "BOOL",
+  "PFLASHWINFO pfwi",
+  "winuser.h"
+ ],
+ "FlushFileBuffers": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile",
+  "fileapi.h"
+ ],
+ "FlushInstructionCache": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, LPCVOID lpBaseAddress, SIZE_T dwSize",
+  "processthreadsapi.h"
+ ],
+ "FlushProcessWriteBuffers": [
+  "kernel32 kernelbase",
+  "VOID",
+  "",
+  "processthreadsapi.h"
+ ],
+ "FreeEnvironmentStringsA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCH penv",
+  "processenv.h"
+ ],
+ "FreeEnvironmentStringsW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPWCH penv",
+  "processenv.h"
+ ],
+ "FreeLibrary": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HMODULE hLibModule",
+  "libloaderapi.h"
+ ],
+ "FreeLibraryAndExitThread": [
+  "kernel32 kernelbase",
+  "VOID",
+  "HMODULE hLibModule, DWORD dwExitCode",
+  "libloaderapi.h"
+ ],
+ "FreeResource": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HGLOBAL hResData",
+  "libloaderapi.h"
+ ],
+ "GetActiveWindow": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetAncestor": [
+  "user32",
+  "HWND",
+  "HWND hwnd, UINT gaFlags",
+  "winuser.h"
+ ],
+ "GetAutoRotationState": [
+  "user32",
+  "BOOL",
+  "PAR_STATE pState",
+  "winuser.h"
+ ],
+ "GetAwarenessFromDpiAwarenessContext": [
+  "user32",
+  "DPI_AWARENESS",
+  "DPI_AWARENESS_CONTEXT value",
+  "winuser.h"
+ ],
+ "GetCIMSSM": [
+  "user32",
+  "BOOL",
+  "INPUT_MESSAGE_SOURCE *inputMessageSource",
+  "winuser.h"
+ ],
+ "GetCapture": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetCaretBlinkTime": [
+  "user32",
+  "UINT",
+  "",
+  "winuser.h"
+ ],
+ "GetCaretPos": [
+  "user32",
+  "BOOL",
+  "LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "GetClassInfoA": [
+  "user32",
+  "BOOL",
+  "HINSTANCE hInstance, LPCSTR lpClassName, LPWNDCLASSA lpWndClass",
+  "winuser.h"
+ ],
+ "GetClassInfoExA": [
+  "user32",
+  "BOOL",
+  "HINSTANCE hInstance, LPCSTR lpszClass, LPWNDCLASSEXA lpwcx",
+  "winuser.h"
+ ],
+ "GetClassInfoExW": [
+  "user32",
+  "BOOL",
+  "HINSTANCE hInstance, LPCWSTR lpszClass, LPWNDCLASSEXW lpwcx",
+  "winuser.h"
+ ],
+ "GetClassInfoW": [
+  "user32",
+  "BOOL",
+  "HINSTANCE hInstance, LPCWSTR lpClassName, LPWNDCLASSW lpWndClass",
+  "winuser.h"
+ ],
+ "GetClientRect": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPRECT lpRect",
+  "winuser.h"
+ ],
+ "GetClipCursor": [
+  "user32",
+  "BOOL",
+  "LPRECT lpRect",
+  "winuser.h"
+ ],
+ "GetClipboardData": [
+  "user32",
+  "HANDLE",
+  "UINT uFormat",
+  "winuser.h"
+ ],
+ "GetClipboardMetadata": [
+  "user32",
+  "BOOL",
+  "UINT format, PGETCLIPBMETADATA metadata",
+  "winuser.h"
+ ],
+ "GetClipboardOwner": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetClipboardSequenceNumber": [
+  "user32",
+  "DWORD",
+  "",
+  "winuser.h"
+ ],
+ "GetClipboardViewer": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetComboBoxInfo": [
+  "user32",
+  "BOOL",
+  "HWND hwndCombo, PCOMBOBOXINFO pcbi",
+  "winuser.h"
+ ],
+ "GetCommandLineA": [
+  "kernel32 kernelbase",
+  "LPSTR",
+  "",
+  "processenv.h"
+ ],
+ "GetCommandLineW": [
+  "kernel32 kernelbase",
+  "LPWSTR",
+  "",
+  "processenv.h"
+ ],
+ "GetCompressedFileSizeA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCSTR lpFileName, LPDWORD lpFileSizeHigh",
+  "fileapi.h"
+ ],
+ "GetCompressedFileSizeW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpFileName, LPDWORD lpFileSizeHigh",
+  "fileapi.h"
+ ],
+ "GetComputerNameExA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "COMPUTER_NAME_FORMAT NameType, LPSTR lpBuffer, LPDWORD nSize",
+  "sysinfoapi.h"
+ ],
+ "GetComputerNameExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "COMPUTER_NAME_FORMAT NameType, LPWSTR lpBuffer, LPDWORD nSize",
+  "sysinfoapi.h"
+ ],
+ "GetCurrentDirectoryA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD nBufferLength, LPSTR lpBuffer",
+  "processenv.h"
+ ],
+ "GetCurrentDirectoryW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD nBufferLength, LPWSTR lpBuffer",
+  "processenv.h"
+ ],
+ "GetCurrentInputMessageSource": [
+  "user32",
+  "BOOL",
+  "INPUT_MESSAGE_SOURCE *inputMessageSource",
+  "winuser.h"
+ ],
+ "GetCurrentMonitorTopologyId": [
+  "user32",
+  "UINT",
+  "",
+  "winuser.h"
+ ],
+ "GetCurrentProcess": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "",
+  "processthreadsapi.h"
+ ],
+ "GetCurrentProcessId": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "processthreadsapi.h"
+ ],
+ "GetCurrentProcessorNumber": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "processthreadsapi.h"
+ ],
+ "GetCurrentProcessorNumberEx": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PPROCESSOR_NUMBER ProcNumber",
+  "processthreadsapi.h"
+ ],
+ "GetCurrentThread": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "",
+  "processthreadsapi.h"
+ ],
+ "GetCurrentThreadId": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "processthreadsapi.h"
+ ],
+ "GetCurrentThreadStackLimits": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PULONG_PTR LowLimit, PULONG_PTR HighLimit",
+  "processthreadsapi.h"
+ ],
+ "GetCursor": [
+  "user32",
+  "HCURSOR",
+  "",
+  "winuser.h"
+ ],
+ "GetCursorInfo": [
+  "user32",
+  "BOOL",
+  "PCURSORINFO pci",
+  "winuser.h"
+ ],
+ "GetCursorPos": [
+  "user32",
+  "BOOL",
+  "LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "GetDC": [
+  "user32",
+  "HDC",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "GetDCEx": [
+  "user32",
+  "HDC",
+  "HWND hWnd, HRGN hrgnClip, DWORD flags",
+  "winuser.h"
+ ],
+ "GetDesktopWindow": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetDeveloperDriveEnablementState": [
+  "kernel32 kernelbase",
+  "DEVELOPER_DRIVE_ENABLEMENT_STATE",
+  "",
+  "sysinfoapi.h"
+ ],
+ "GetDialogControlDpiChangeBehavior": [
+  "user32",
+  "DIALOG_CONTROL_DPI_CHANGE_BEHAVIORS",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "GetDialogDpiChangeBehavior": [
+  "user32",
+  "DIALOG_DPI_CHANGE_BEHAVIORS",
+  "HWND hDlg",
+  "winuser.h"
+ ],
+ "GetDiskFreeSpaceA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpRootPathName, LPDWORD lpSectorsPerCluster, LPDWORD lpBytesPerSector, LPDWORD lpNumberOfFreeClusters, LPDWORD lpTotalNumberOfClusters",
+  "fileapi.h"
+ ],
+ "GetDiskFreeSpaceExA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpDirectoryName, PULARGE_INTEGER lpFreeBytesAvailableToCaller, PULARGE_INTEGER lpTotalNumberOfBytes, PULARGE_INTEGER lpTotalNumberOfFreeBytes",
+  "fileapi.h"
+ ],
+ "GetDiskFreeSpaceExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpDirectoryName, PULARGE_INTEGER lpFreeBytesAvailableToCaller, PULARGE_INTEGER lpTotalNumberOfBytes, PULARGE_INTEGER lpTotalNumberOfFreeBytes",
+  "fileapi.h"
+ ],
+ "GetDiskFreeSpaceW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpRootPathName, LPDWORD lpSectorsPerCluster, LPDWORD lpBytesPerSector, LPDWORD lpNumberOfFreeClusters, LPDWORD lpTotalNumberOfClusters",
+  "fileapi.h"
+ ],
+ "GetDiskSpaceInformationA": [
+  "kernel32 kernelbase",
+  "HRESULT",
+  "LPCSTR rootPath, DISK_SPACE_INFORMATION* diskSpaceInfo",
+  "fileapi.h"
+ ],
+ "GetDiskSpaceInformationW": [
+  "kernel32 kernelbase",
+  "HRESULT",
+  "LPCWSTR rootPath, DISK_SPACE_INFORMATION* diskSpaceInfo",
+  "fileapi.h"
+ ],
+ "GetDisplayAutoRotationPreferences": [
+  "user32",
+  "BOOL",
+  "ORIENTATION_PREFERENCE *pOrientation",
+  "winuser.h"
+ ],
+ "GetDisplayAutoRotationPreferencesByProcessId": [
+  "user32",
+  "BOOL",
+  "DWORD dwProcessId, ORIENTATION_PREFERENCE *pOrientation, BOOL *fRotateScreen",
+  "winuser.h"
+ ],
+ "GetDisplayConfigBufferSizes": [
+  "user32",
+  "LONG",
+  "UINT32 flags, UINT32* numPathArrayElements, UINT32* numModeInfoArrayElements",
+  "winuser.h"
+ ],
+ "GetDoubleClickTime": [
+  "user32",
+  "UINT",
+  "",
+  "winuser.h"
+ ],
+ "GetDpiAwarenessContextForProcess": [
+  "user32",
+  "DPI_AWARENESS_CONTEXT",
+  "HANDLE hProcess",
+  "winuser.h"
+ ],
+ "GetDpiForSystem": [
+  "user32",
+  "UINT",
+  "",
+  "winuser.h"
+ ],
+ "GetDpiForWindow": [
+  "user32",
+  "UINT",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "GetDpiFromDpiAwarenessContext": [
+  "user32",
+  "UINT",
+  "DPI_AWARENESS_CONTEXT value",
+  "winuser.h"
+ ],
+ "GetDriveTypeA": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPCSTR lpRootPathName",
+  "fileapi.h"
+ ],
+ "GetDriveTypeW": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPCWSTR lpRootPathName",
+  "fileapi.h"
+ ],
+ "GetDynamicTimeZoneInformation": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "PDYNAMIC_TIME_ZONE_INFORMATION pTimeZoneInformation",
+  "timezoneapi.h"
+ ],
+ "GetDynamicTimeZoneInformationEffectiveYears": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "CONST PDYNAMIC_TIME_ZONE_INFORMATION lpTimeZoneInformation, LPDWORD FirstYear, LPDWORD LastYear",
+  "timezoneapi.h"
+ ],
+ "GetEnvironmentStrings": [
+  "kernel32 kernelbase",
+  "LPCH",
+  "",
+  "processenv.h"
+ ],
+ "GetEnvironmentStringsW": [
+  "kernel32 kernelbase",
+  "LPWCH",
+  "",
+  "processenv.h"
+ ],
+ "GetEnvironmentVariableA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCSTR lpName, LPSTR lpBuffer, DWORD nSize",
+  "processenv.h"
+ ],
+ "GetEnvironmentVariableW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpName, LPWSTR lpBuffer, DWORD nSize",
+  "processenv.h"
+ ],
+ "GetErrorMode": [
+  "kernel32 kernelbase",
+  "UINT",
+  "",
+  "errhandlingapi.h"
+ ],
+ "GetExitCodeProcess": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, LPDWORD lpExitCode",
+  "processthreadsapi.h"
+ ],
+ "GetExitCodeThread": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, LPDWORD lpExitCode",
+  "processthreadsapi.h"
+ ],
+ "GetFileAttributesA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCSTR lpFileName",
+  "fileapi.h"
+ ],
+ "GetFileAttributesW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpFileName",
+  "fileapi.h"
+ ],
+ "GetFileInformationByHandle": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LPBY_HANDLE_FILE_INFORMATION lpFileInformation",
+  "fileapi.h"
+ ],
+ "GetFileSize": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hFile, LPDWORD lpFileSizeHigh",
+  "fileapi.h"
+ ],
+ "GetFileSizeEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, PLARGE_INTEGER lpFileSize",
+  "fileapi.h"
+ ],
+ "GetFileTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LPFILETIME lpCreationTime, LPFILETIME lpLastAccessTime, LPFILETIME lpLastWriteTime",
+  "fileapi.h"
+ ],
+ "GetFileType": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hFile",
+  "fileapi.h"
+ ],
+ "GetFinalPathNameByHandleA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hFile, LPSTR lpszFilePath, DWORD cchFilePath, DWORD dwFlags",
+  "fileapi.h"
+ ],
+ "GetFinalPathNameByHandleW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hFile, LPWSTR lpszFilePath, DWORD cchFilePath, DWORD dwFlags",
+  "fileapi.h"
+ ],
+ "GetFocus": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetForegroundWindow": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetFullPathNameA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCSTR lpFileName, DWORD nBufferLength, LPSTR lpBuffer, LPSTR* lpFilePart",
+  "fileapi.h"
+ ],
+ "GetFullPathNameW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpFileName, DWORD nBufferLength, LPWSTR lpBuffer, LPWSTR* lpFilePart",
+  "fileapi.h"
+ ],
+ "GetGUIThreadInfo": [
+  "user32",
+  "BOOL",
+  "DWORD idThread, PGUITHREADINFO pgui",
+  "winuser.h"
+ ],
+ "GetGestureExtraArgs": [
+  "user32",
+  "BOOL",
+  "HGESTUREINFO hGestureInfo, UINT cbExtraArgs, PBYTE pExtraArgs",
+  "winuser.h"
+ ],
+ "GetGestureInfo": [
+  "user32",
+  "BOOL",
+  "HGESTUREINFO hGestureInfo, PGESTUREINFO pGestureInfo",
+  "winuser.h"
+ ],
+ "GetGuiResources": [
+  "user32",
+  "DWORD",
+  "HANDLE hProcess, DWORD uiFlags",
+  "winuser.h"
+ ],
+ "GetHandleInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hObject, LPDWORD lpdwFlags",
+  "handleapi.h"
+ ],
+ "GetIconInfo": [
+  "user32",
+  "BOOL",
+  "HICON hIcon, PICONINFO piconinfo",
+  "winuser.h"
+ ],
+ "GetIconInfoExA": [
+  "user32",
+  "BOOL",
+  "HICON hicon, PICONINFOEXA piconinfo",
+  "winuser.h"
+ ],
+ "GetIconInfoExW": [
+  "user32",
+  "BOOL",
+  "HICON hicon, PICONINFOEXW piconinfo",
+  "winuser.h"
+ ],
+ "GetInputState": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "GetKBCodePage": [
+  "user32",
+  "UINT",
+  "",
+  "winuser.h"
+ ],
+ "GetKeyboardLayout": [
+  "user32",
+  "HKL",
+  "DWORD idThread",
+  "winuser.h"
+ ],
+ "GetKeyboardLayoutNameA": [
+  "user32",
+  "BOOL",
+  "LPSTR pwszKLID",
+  "winuser.h"
+ ],
+ "GetKeyboardLayoutNameW": [
+  "user32",
+  "BOOL",
+  "LPWSTR pwszKLID",
+  "winuser.h"
+ ],
+ "GetKeyboardState": [
+  "user32",
+  "BOOL",
+  "PBYTE lpKeyState",
+  "winuser.h"
+ ],
+ "GetLastActivePopup": [
+  "user32",
+  "HWND",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "GetLastError": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "errhandlingapi.h"
+ ],
+ "GetLastInputInfo": [
+  "user32",
+  "BOOL",
+  "PLASTINPUTINFO plii",
+  "winuser.h"
+ ],
+ "GetLayeredWindowAttributes": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, COLORREF* pcrKey, BYTE* pbAlpha, DWORD* pdwFlags",
+  "winuser.h"
+ ],
+ "GetListBoxInfo": [
+  "user32",
+  "DWORD",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "GetLocalTime": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPSYSTEMTIME lpSystemTime",
+  "sysinfoapi.h"
+ ],
+ "GetLogicalDriveStringsW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD nBufferLength, LPWSTR lpBuffer",
+  "fileapi.h"
+ ],
+ "GetLogicalDrives": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "fileapi.h"
+ ],
+ "GetLogicalProcessorInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PSYSTEM_LOGICAL_PROCESSOR_INFORMATION Buffer, PDWORD ReturnedLength",
+  "sysinfoapi.h"
+ ],
+ "GetLogicalProcessorInformationEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LOGICAL_PROCESSOR_RELATIONSHIP RelationshipType, PSYSTEM_LOGICAL_PROCESSOR_INFORMATION_EX Buffer, PDWORD ReturnedLength",
+  "sysinfoapi.h"
+ ],
+ "GetLongPathNameA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCSTR lpszShortPath, LPSTR lpszLongPath, DWORD cchBuffer",
+  "fileapi.h"
+ ],
+ "GetLongPathNameW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpszShortPath, LPWSTR lpszLongPath, DWORD cchBuffer",
+  "fileapi.h"
+ ],
+ "GetMachineTypeAttributes": [
+  "kernel32 kernelbase",
+  "HRESULT",
+  "USHORT Machine, MACHINE_ATTRIBUTES* MachineTypeAttributes",
+  "processthreadsapi.h"
+ ],
+ "GetMenu": [
+  "user32",
+  "HMENU",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "GetMenuBarInfo": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, LONG idObject, LONG idItem, PMENUBARINFO pmbi",
+  "winuser.h"
+ ],
+ "GetMenuCheckMarkDimensions": [
+  "user32",
+  "LONG",
+  "",
+  "winuser.h"
+ ],
+ "GetMenuDefaultItem": [
+  "user32",
+  "UINT",
+  "HMENU hMenu, UINT fByPos, UINT gmdiFlags",
+  "winuser.h"
+ ],
+ "GetMenuItemInfoA": [
+  "user32",
+  "BOOL",
+  "HMENU hmenu, UINT item, BOOL fByPosition, LPMENUITEMINFOA lpmii",
+  "winuser.h"
+ ],
+ "GetMenuItemInfoW": [
+  "user32",
+  "BOOL",
+  "HMENU hmenu, UINT item, BOOL fByPosition, LPMENUITEMINFOW lpmii",
+  "winuser.h"
+ ],
+ "GetMenuItemRect": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, HMENU hMenu, UINT uItem, LPRECT lprcItem",
+  "winuser.h"
+ ],
+ "GetMenuState": [
+  "user32",
+  "UINT",
+  "HMENU hMenu, UINT uId, UINT uFlags",
+  "winuser.h"
+ ],
+ "GetMessageA": [
+  "user32",
+  "BOOL",
+  "LPMSG lpMsg, HWND hWnd, UINT wMsgFilterMin, UINT wMsgFilterMax",
+  "winuser.h"
+ ],
+ "GetMessageExtraInfo": [
+  "user32",
+  "LPARAM",
+  "",
+  "winuser.h"
+ ],
+ "GetMessagePos": [
+  "user32",
+  "DWORD",
+  "",
+  "winuser.h"
+ ],
+ "GetMessageTime": [
+  "user32",
+  "LONG",
+  "",
+  "winuser.h"
+ ],
+ "GetMessageW": [
+  "user32",
+  "BOOL",
+  "LPMSG lpMsg, HWND hWnd, UINT wMsgFilterMin, UINT wMsgFilterMax",
+  "winuser.h"
+ ],
+ "GetModuleHandleA": [
+  "kernel32 kernelbase",
+  "HMODULE",
+  "LPCSTR lpModuleName",
+  "libloaderapi.h"
+ ],
+ "GetModuleHandleExA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwFlags, LPCSTR lpModuleName, HMODULE* phModule",
+  "libloaderapi.h"
+ ],
+ "GetModuleHandleExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwFlags, LPCWSTR lpModuleName, HMODULE* phModule",
+  "libloaderapi.h"
+ ],
+ "GetModuleHandleW": [
+  "kernel32 kernelbase",
+  "HMODULE",
+  "LPCWSTR lpModuleName",
+  "libloaderapi.h"
+ ],
+ "GetMonitorInfoA": [
+  "user32",
+  "BOOL",
+  "HMONITOR hMonitor, LPMONITORINFO lpmi",
+  "winuser.h"
+ ],
+ "GetMonitorInfoW": [
+  "user32",
+  "BOOL",
+  "HMONITOR hMonitor, LPMONITORINFO lpmi",
+  "winuser.h"
+ ],
+ "GetNativeSystemInfo": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPSYSTEM_INFO lpSystemInfo",
+  "sysinfoapi.h"
+ ],
+ "GetNextDlgGroupItem": [
+  "user32",
+  "HWND",
+  "HWND hDlg, HWND hCtl, BOOL bPrevious",
+  "winuser.h"
+ ],
+ "GetNextDlgTabItem": [
+  "user32",
+  "HWND",
+  "HWND hDlg, HWND hCtl, BOOL bPrevious",
+  "winuser.h"
+ ],
+ "GetOpenClipboardWindow": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetOsManufacturingMode": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PBOOL pbEnabled",
+  "sysinfoapi.h"
+ ],
+ "GetOsSafeBootMode": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PDWORD Flags",
+  "sysinfoapi.h"
+ ],
+ "GetParent": [
+  "user32",
+  "HWND",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "GetPhysicalCursorPos": [
+  "user32",
+  "BOOL",
+  "LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "GetPhysicallyInstalledSystemMemory": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PULONGLONG TotalMemoryInKilobytes",
+  "sysinfoapi.h"
+ ],
+ "GetPointerCursorId": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *cursorId",
+  "winuser.h"
+ ],
+ "GetPointerDevice": [
+  "user32",
+  "BOOL",
+  "HANDLE device, POINTER_DEVICE_INFO *pointerDevice",
+  "winuser.h"
+ ],
+ "GetPointerDeviceCursors": [
+  "user32",
+  "BOOL",
+  "HANDLE device, UINT32* cursorCount, POINTER_DEVICE_CURSOR_INFO *deviceCursors",
+  "winuser.h"
+ ],
+ "GetPointerDeviceProperties": [
+  "user32",
+  "BOOL",
+  "HANDLE device, UINT32* propertyCount, POINTER_DEVICE_PROPERTY *pointerProperties",
+  "winuser.h"
+ ],
+ "GetPointerDeviceRects": [
+  "user32",
+  "BOOL",
+  "HANDLE device, RECT* pointerDeviceRect, RECT* displayRect",
+  "winuser.h"
+ ],
+ "GetPointerDevices": [
+  "user32",
+  "BOOL",
+  "UINT32* deviceCount, POINTER_DEVICE_INFO *pointerDevices",
+  "winuser.h"
+ ],
+ "GetPointerFrameInfo": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *pointerCount, POINTER_INFO *pointerInfo",
+  "winuser.h"
+ ],
+ "GetPointerFrameInfoHistory": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *entriesCount, UINT32 *pointerCount, POINTER_INFO *pointerInfo",
+  "winuser.h"
+ ],
+ "GetPointerFramePenInfo": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *pointerCount, POINTER_PEN_INFO *penInfo",
+  "winuser.h"
+ ],
+ "GetPointerFramePenInfoHistory": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *entriesCount, UINT32 *pointerCount, POINTER_PEN_INFO *penInfo",
+  "winuser.h"
+ ],
+ "GetPointerFrameTouchInfo": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *pointerCount, POINTER_TOUCH_INFO *touchInfo",
+  "winuser.h"
+ ],
+ "GetPointerFrameTouchInfoHistory": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *entriesCount, UINT32 *pointerCount, POINTER_TOUCH_INFO *touchInfo",
+  "winuser.h"
+ ],
+ "GetPointerInfo": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, POINTER_INFO *pointerInfo",
+  "winuser.h"
+ ],
+ "GetPointerInfoHistory": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *entriesCount, POINTER_INFO *pointerInfo",
+  "winuser.h"
+ ],
+ "GetPointerInputTransform": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 historyCount, INPUT_TRANSFORM *inputTransform",
+  "winuser.h"
+ ],
+ "GetPointerPenInfo": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, POINTER_PEN_INFO *penInfo",
+  "winuser.h"
+ ],
+ "GetPointerPenInfoHistory": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *entriesCount, POINTER_PEN_INFO *penInfo",
+  "winuser.h"
+ ],
+ "GetPointerTouchInfo": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, POINTER_TOUCH_INFO *touchInfo",
+  "winuser.h"
+ ],
+ "GetPointerTouchInfoHistory": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 *entriesCount, POINTER_TOUCH_INFO *touchInfo",
+  "winuser.h"
+ ],
+ "GetPointerType": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, POINTER_INPUT_TYPE *pointerType",
+  "winuser.h"
+ ],
+ "GetPriorityClass": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hProcess",
+  "processthreadsapi.h"
+ ],
+ "GetProcAddress": [
+  "kernel32 kernelbase",
+  "FARPROC",
+  "HMODULE hModule, LPCSTR lpProcName",
+  "libloaderapi.h"
+ ],
+ "GetProcessDefaultCpuSetMasks": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Process, PGROUP_AFFINITY CpuSetMasks, USHORT CpuSetMaskCount, PUSHORT RequiredMaskCount",
+  "processthreadsapi.h"
+ ],
+ "GetProcessDefaultCpuSets": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Process, PULONG CpuSetIds, ULONG CpuSetIdCount, PULONG RequiredIdCount",
+  "processthreadsapi.h"
+ ],
+ "GetProcessDefaultLayout": [
+  "user32",
+  "BOOL",
+  "DWORD *pdwDefaultLayout",
+  "winuser.h"
+ ],
+ "GetProcessHandleCount": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, PDWORD pdwHandleCount",
+  "processthreadsapi.h"
+ ],
+ "GetProcessHeap": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "",
+  "heapapi.h"
+ ],
+ "GetProcessHeaps": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD NumberOfHeaps, PHANDLE ProcessHeaps",
+  "heapapi.h"
+ ],
+ "GetProcessId": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE Process",
+  "processthreadsapi.h"
+ ],
+ "GetProcessIdOfThread": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE Thread",
+  "processthreadsapi.h"
+ ],
+ "GetProcessInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, PROCESS_INFORMATION_CLASS ProcessInformationClass, LPVOID ProcessInformation, DWORD ProcessInformationSize",
+  "processthreadsapi.h"
+ ],
+ "GetProcessMitigationPolicy": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, PROCESS_MITIGATION_POLICY MitigationPolicy, PVOID lpBuffer, SIZE_T dwLength",
+  "processthreadsapi.h"
+ ],
+ "GetProcessPriorityBoost": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, PBOOL pDisablePriorityBoost",
+  "processthreadsapi.h"
+ ],
+ "GetProcessShutdownParameters": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPDWORD lpdwLevel, LPDWORD lpdwFlags",
+  "processthreadsapi.h"
+ ],
+ "GetProcessTimes": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, LPFILETIME lpCreationTime, LPFILETIME lpExitTime, LPFILETIME lpKernelTime, LPFILETIME lpUserTime",
+  "processthreadsapi.h"
+ ],
+ "GetProcessVersion": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD ProcessId",
+  "processthreadsapi.h"
+ ],
+ "GetProcessWindowStation": [
+  "user32",
+  "HWINSTA",
+  "",
+  "winuser.h"
+ ],
+ "GetProcessorSystemCycleTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "USHORT Group, PSYSTEM_PROCESSOR_CYCLE_TIME_INFORMATION Buffer, PDWORD ReturnedLength",
+  "sysinfoapi.h"
+ ],
+ "GetProductInfo": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwOSMajorVersion, DWORD dwOSMinorVersion, DWORD dwSpMajorVersion, DWORD dwSpMinorVersion, PDWORD pdwReturnedProductType",
+  "sysinfoapi.h"
+ ],
+ "GetPropA": [
+  "user32",
+  "HANDLE",
+  "HWND hWnd, LPCSTR lpString",
+  "winuser.h"
+ ],
+ "GetPropW": [
+  "user32",
+  "HANDLE",
+  "HWND hWnd, LPCWSTR lpString",
+  "winuser.h"
+ ],
+ "GetQueueStatus": [
+  "user32",
+  "DWORD",
+  "UINT flags",
+  "winuser.h"
+ ],
+ "GetRawInputBuffer": [
+  "user32",
+  "UINT",
+  "PRAWINPUT pData, PUINT pcbSize, UINT cbSizeHeader",
+  "winuser.h"
+ ],
+ "GetRawInputData": [
+  "user32",
+  "UINT",
+  "HRAWINPUT hRawInput, UINT uiCommand, LPVOID pData, PUINT pcbSize, UINT cbSizeHeader",
+  "winuser.h"
+ ],
+ "GetRawInputDeviceInfoA": [
+  "user32",
+  "UINT",
+  "HANDLE hDevice, UINT uiCommand, LPVOID pData, PUINT pcbSize",
+  "winuser.h"
+ ],
+ "GetRawInputDeviceInfoW": [
+  "user32",
+  "UINT",
+  "HANDLE hDevice, UINT uiCommand, LPVOID pData, PUINT pcbSize",
+  "winuser.h"
+ ],
+ "GetRawInputDeviceList": [
+  "user32",
+  "UINT",
+  "PRAWINPUTDEVICELIST pRawInputDeviceList, PUINT puiNumDevices, UINT cbSize",
+  "winuser.h"
+ ],
+ "GetRawPointerDeviceData": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId, UINT32 historyCount, UINT32 propertiesCount, POINTER_DEVICE_PROPERTY* pProperties, LONG* pValues",
+  "winuser.h"
+ ],
+ "GetRegisteredRawInputDevices": [
+  "user32",
+  "UINT",
+  "PRAWINPUTDEVICE pRawInputDevices, PUINT puiNumDevices, UINT cbSize",
+  "winuser.h"
+ ],
+ "GetRuntimeAttestationReport": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "UCHAR* Nonce, UINT16 PackageVersion, UINT64 ReportTypesBitmap, PVOID ReportBuffer, PUINT32 ReportBufferSize",
+  "sysinfoapi.h"
+ ],
+ "GetScrollBarInfo": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, LONG idObject, PSCROLLBARINFO psbi",
+  "winuser.h"
+ ],
+ "GetServiceDirectory": [
+  "advapi32 sechost",
+  "DWORD",
+  "SERVICE_STATUS_HANDLE hServiceStatus, SERVICE_DIRECTORY_TYPE eDirectoryType, PWCHAR lpPathBuffer, DWORD cchPathBufferLength, DWORD *lpcchRequiredBufferLength",
+  "winsvc.h"
+ ],
+ "GetServiceDisplayNameA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, LPCSTR lpServiceName, LPSTR lpDisplayName, LPDWORD lpcchBuffer",
+  "winsvc.h"
+ ],
+ "GetServiceDisplayNameW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, LPCWSTR lpServiceName, LPWSTR lpDisplayName, LPDWORD lpcchBuffer",
+  "winsvc.h"
+ ],
+ "GetServiceKeyNameA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, LPCSTR lpDisplayName, LPSTR lpServiceName, LPDWORD lpcchBuffer",
+  "winsvc.h"
+ ],
+ "GetServiceKeyNameW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, LPCWSTR lpDisplayName, LPWSTR lpServiceName, LPDWORD lpcchBuffer",
+  "winsvc.h"
+ ],
+ "GetServiceRegistryStateKey": [
+  "advapi32 sechost",
+  "DWORD",
+  "SERVICE_STATUS_HANDLE ServiceStatusHandle, SERVICE_REGISTRY_STATE_TYPE StateType, DWORD AccessMask, HKEY *ServiceStateKey",
+  "winsvc.h"
+ ],
+ "GetSharedServiceDirectory": [
+  "advapi32 sechost",
+  "DWORD",
+  "SC_HANDLE ServiceHandle, SERVICE_SHARED_DIRECTORY_TYPE DirectoryType, PWCHAR PathBuffer, DWORD PathBufferLength, DWORD *RequiredBufferLength",
+  "winsvc.h"
+ ],
+ "GetSharedServiceRegistryStateKey": [
+  "advapi32 sechost",
+  "DWORD",
+  "SC_HANDLE ServiceHandle, SERVICE_SHARED_REGISTRY_STATE_TYPE StateType, DWORD AccessMask, HKEY *ServiceStateKey",
+  "winsvc.h"
+ ],
+ "GetShellWindow": [
+  "user32",
+  "HWND",
+  "",
+  "winuser.h"
+ ],
+ "GetShortPathNameW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpszLongPath, LPWSTR lpszShortPath, DWORD cchBuffer",
+  "fileapi.h"
+ ],
+ "GetStartupInfoW": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPSTARTUPINFOW lpStartupInfo",
+  "processthreadsapi.h"
+ ],
+ "GetStdHandle": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD nStdHandle",
+  "processenv.h"
+ ],
+ "GetSystemCpuSetInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PSYSTEM_CPU_SET_INFORMATION Information, ULONG BufferLength, PULONG ReturnedLength, HANDLE Process, ULONG Flags",
+  "processthreadsapi.h"
+ ],
+ "GetSystemDirectoryA": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPSTR lpBuffer, UINT uSize",
+  "sysinfoapi.h"
+ ],
+ "GetSystemDirectoryW": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPWSTR lpBuffer, UINT uSize",
+  "sysinfoapi.h"
+ ],
+ "GetSystemDpiForProcess": [
+  "user32",
+  "UINT",
+  "HANDLE hProcess",
+  "winuser.h"
+ ],
+ "GetSystemFirmwareTable": [
+  "kernel32 kernelbase",
+  "UINT",
+  "DWORD FirmwareTableProviderSignature, DWORD FirmwareTableID, PVOID pFirmwareTableBuffer, DWORD BufferSize",
+  "sysinfoapi.h"
+ ],
+ "GetSystemInfo": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPSYSTEM_INFO lpSystemInfo",
+  "sysinfoapi.h"
+ ],
+ "GetSystemLeapSecondInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PBOOL Enabled, PDWORD Flags",
+  "sysinfoapi.h"
+ ],
+ "GetSystemMenu": [
+  "user32",
+  "HMENU",
+  "HWND hWnd, BOOL bRevert",
+  "winuser.h"
+ ],
+ "GetSystemTime": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPSYSTEMTIME lpSystemTime",
+  "sysinfoapi.h"
+ ],
+ "GetSystemTimeAdjustment": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PDWORD lpTimeAdjustment, PDWORD lpTimeIncrement, PBOOL lpTimeAdjustmentDisabled",
+  "sysinfoapi.h"
+ ],
+ "GetSystemTimeAdjustmentPrecise": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PDWORD64 lpTimeAdjustment, PDWORD64 lpTimeIncrement, PBOOL lpTimeAdjustmentDisabled",
+  "sysinfoapi.h"
+ ],
+ "GetSystemTimeAsFileTime": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPFILETIME lpSystemTimeAsFileTime",
+  "sysinfoapi.h"
+ ],
+ "GetSystemTimePreciseAsFileTime": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPFILETIME lpSystemTimeAsFileTime",
+  "sysinfoapi.h"
+ ],
+ "GetSystemTimes": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PFILETIME lpIdleTime, PFILETIME lpKernelTime, PFILETIME lpUserTime",
+  "processthreadsapi.h"
+ ],
+ "GetSystemWindowsDirectoryA": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPSTR lpBuffer, UINT uSize",
+  "sysinfoapi.h"
+ ],
+ "GetSystemWindowsDirectoryW": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPWSTR lpBuffer, UINT uSize",
+  "sysinfoapi.h"
+ ],
+ "GetTempFileNameA": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPCSTR lpPathName, LPCSTR lpPrefixString, UINT uUnique, LPSTR lpTempFileName",
+  "fileapi.h"
+ ],
+ "GetTempFileNameW": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPCWSTR lpPathName, LPCWSTR lpPrefixString, UINT uUnique, LPWSTR lpTempFileName",
+  "fileapi.h"
+ ],
+ "GetTempPath2A": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD BufferLength, LPSTR Buffer",
+  "fileapi.h"
+ ],
+ "GetTempPath2W": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD BufferLength, LPWSTR Buffer",
+  "fileapi.h"
+ ],
+ "GetTempPathA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD nBufferLength, LPSTR lpBuffer",
+  "fileapi.h"
+ ],
+ "GetTempPathW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD nBufferLength, LPWSTR lpBuffer",
+  "fileapi.h"
+ ],
+ "GetThreadContext": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, LPCONTEXT lpContext",
+  "processthreadsapi.h"
+ ],
+ "GetThreadDescription": [
+  "kernel32 kernelbase",
+  "HRESULT",
+  "HANDLE hThread, PWSTR* ppszThreadDescription",
+  "processthreadsapi.h"
+ ],
+ "GetThreadDesktop": [
+  "user32",
+  "HDESK",
+  "DWORD dwThreadId",
+  "winuser.h"
+ ],
+ "GetThreadDpiAwarenessContext": [
+  "user32",
+  "DPI_AWARENESS_CONTEXT",
+  "",
+  "winuser.h"
+ ],
+ "GetThreadDpiHostingBehavior": [
+  "user32",
+  "DPI_HOSTING_BEHAVIOR",
+  "",
+  "winuser.h"
+ ],
+ "GetThreadErrorMode": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "errhandlingapi.h"
+ ],
+ "GetThreadIOPendingFlag": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, PBOOL lpIOIsPending",
+  "processthreadsapi.h"
+ ],
+ "GetThreadId": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE Thread",
+  "processthreadsapi.h"
+ ],
+ "GetThreadIdealProcessorEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, PPROCESSOR_NUMBER lpIdealProcessor",
+  "processthreadsapi.h"
+ ],
+ "GetThreadInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, THREAD_INFORMATION_CLASS ThreadInformationClass, LPVOID ThreadInformation, DWORD ThreadInformationSize",
+  "processthreadsapi.h"
+ ],
+ "GetThreadPriorityBoost": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, PBOOL pDisablePriorityBoost",
+  "processthreadsapi.h"
+ ],
+ "GetThreadSelectedCpuSetMasks": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Thread, PGROUP_AFFINITY CpuSetMasks, USHORT CpuSetMaskCount, PUSHORT RequiredMaskCount",
+  "processthreadsapi.h"
+ ],
+ "GetThreadSelectedCpuSets": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Thread, PULONG CpuSetIds, ULONG CpuSetIdCount, PULONG RequiredIdCount",
+  "processthreadsapi.h"
+ ],
+ "GetThreadTimes": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, LPFILETIME lpCreationTime, LPFILETIME lpExitTime, LPFILETIME lpKernelTime, LPFILETIME lpUserTime",
+  "processthreadsapi.h"
+ ],
+ "GetTickCount": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "sysinfoapi.h"
+ ],
+ "GetTickCount64": [
+  "kernel32 kernelbase",
+  "ULONGLONG",
+  "",
+  "sysinfoapi.h"
+ ],
+ "GetTimeZoneInformation": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPTIME_ZONE_INFORMATION lpTimeZoneInformation",
+  "timezoneapi.h"
+ ],
+ "GetTimeZoneInformationForYear": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "USHORT wYear, PDYNAMIC_TIME_ZONE_INFORMATION pdtzi, LPTIME_ZONE_INFORMATION ptzi",
+  "timezoneapi.h"
+ ],
+ "GetTitleBarInfo": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, PTITLEBARINFO pti",
+  "winuser.h"
+ ],
+ "GetTopWindow": [
+  "user32",
+  "HWND",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "GetUnpredictedMessagePos": [
+  "user32",
+  "DWORD",
+  "",
+  "winuser.h"
+ ],
+ "GetUpdateRect": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPRECT lpRect, BOOL bErase",
+  "winuser.h"
+ ],
+ "GetUpdatedClipboardFormats": [
+  "user32",
+  "BOOL",
+  "PUINT lpuiFormats, UINT cFormats, PUINT pcFormatsOut",
+  "winuser.h"
+ ],
+ "GetUserObjectSecurity": [
+  "user32",
+  "BOOL",
+  "HANDLE hObj, PSECURITY_INFORMATION pSIRequested, PSECURITY_DESCRIPTOR pSID, DWORD nLength, LPDWORD lpnLengthNeeded",
+  "winuser.h"
+ ],
+ "GetVersion": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "sysinfoapi.h"
+ ],
+ "GetVersionExA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPOSVERSIONINFOA lpVersionInformation",
+  "sysinfoapi.h"
+ ],
+ "GetVersionExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPOSVERSIONINFOW lpVersionInformation",
+  "sysinfoapi.h"
+ ],
+ "GetVolumeInformationA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpRootPathName, LPSTR lpVolumeNameBuffer, DWORD nVolumeNameSize, LPDWORD lpVolumeSerialNumber, LPDWORD lpMaximumComponentLength, LPDWORD lpFileSystemFlags, LPSTR lpFileSystemNameBuffer, DWORD nFileSystemNameSize",
+  "fileapi.h"
+ ],
+ "GetVolumeInformationByHandleW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LPWSTR lpVolumeNameBuffer, DWORD nVolumeNameSize, LPDWORD lpVolumeSerialNumber, LPDWORD lpMaximumComponentLength, LPDWORD lpFileSystemFlags, LPWSTR lpFileSystemNameBuffer, DWORD nFileSystemNameSize",
+  "fileapi.h"
+ ],
+ "GetVolumeInformationW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpRootPathName, LPWSTR lpVolumeNameBuffer, DWORD nVolumeNameSize, LPDWORD lpVolumeSerialNumber, LPDWORD lpMaximumComponentLength, LPDWORD lpFileSystemFlags, LPWSTR lpFileSystemNameBuffer, DWORD nFileSystemNameSize",
+  "fileapi.h"
+ ],
+ "GetVolumeNameForVolumeMountPointW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpszVolumeMountPoint, LPWSTR lpszVolumeName, DWORD cchBufferLength",
+  "fileapi.h"
+ ],
+ "GetVolumePathNameW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpszFileName, LPWSTR lpszVolumePathName, DWORD cchBufferLength",
+  "fileapi.h"
+ ],
+ "GetVolumePathNamesForVolumeNameW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpszVolumeName, LPWCH lpszVolumePathNames, DWORD cchBufferLength, PDWORD lpcchReturnLength",
+  "fileapi.h"
+ ],
+ "GetWindow": [
+  "user32",
+  "HWND",
+  "HWND hWnd, UINT uCmd",
+  "winuser.h"
+ ],
+ "GetWindowDC": [
+  "user32",
+  "HDC",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "GetWindowDisplayAffinity": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, DWORD* pdwAffinity",
+  "winuser.h"
+ ],
+ "GetWindowDpiAwarenessContext": [
+  "user32",
+  "DPI_AWARENESS_CONTEXT",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "GetWindowDpiHostingBehavior": [
+  "user32",
+  "DPI_HOSTING_BEHAVIOR",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "GetWindowFeedbackSetting": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, FEEDBACK_TYPE feedback, DWORD dwFlags, UINT32* pSize, VOID* config",
+  "winuser.h"
+ ],
+ "GetWindowInfo": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, PWINDOWINFO pwi",
+  "winuser.h"
+ ],
+ "GetWindowModuleFileNameA": [
+  "user32",
+  "UINT",
+  "HWND hwnd, LPSTR pszFileName, UINT cchFileNameMax",
+  "winuser.h"
+ ],
+ "GetWindowModuleFileNameW": [
+  "user32",
+  "UINT",
+  "HWND hwnd, LPWSTR pszFileName, UINT cchFileNameMax",
+  "winuser.h"
+ ],
+ "GetWindowPlacement": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, WINDOWPLACEMENT *lpwndpl",
+  "winuser.h"
+ ],
+ "GetWindowRect": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPRECT lpRect",
+  "winuser.h"
+ ],
+ "GetWindowThreadProcessId": [
+  "user32",
+  "DWORD",
+  "HWND hWnd, LPDWORD lpdwProcessId",
+  "winuser.h"
+ ],
+ "GetWindowsDirectoryA": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPSTR lpBuffer, UINT uSize",
+  "sysinfoapi.h"
+ ],
+ "GetWindowsDirectoryW": [
+  "kernel32 kernelbase",
+  "UINT",
+  "LPWSTR lpBuffer, UINT uSize",
+  "sysinfoapi.h"
+ ],
+ "GlobalMemoryStatusEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPMEMORYSTATUSEX lpBuffer",
+  "sysinfoapi.h"
+ ],
+ "HeapAlloc": [
+  "kernel32 kernelbase",
+  "LPVOID",
+  "HANDLE hHeap, DWORD dwFlags, SIZE_T dwBytes",
+  "heapapi.h"
+ ],
+ "HeapCompact": [
+  "kernel32 kernelbase",
+  "SIZE_T",
+  "HANDLE hHeap, DWORD dwFlags",
+  "heapapi.h"
+ ],
+ "HeapCreate": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD flOptions, SIZE_T dwInitialSize, SIZE_T dwMaximumSize",
+  "heapapi.h"
+ ],
+ "HeapDestroy": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hHeap",
+  "heapapi.h"
+ ],
+ "HeapLock": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hHeap",
+  "heapapi.h"
+ ],
+ "HeapQueryInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE HeapHandle, HEAP_INFORMATION_CLASS HeapInformationClass, PVOID HeapInformation, SIZE_T HeapInformationLength, PSIZE_T ReturnLength",
+  "heapapi.h"
+ ],
+ "HeapReAlloc": [
+  "kernel32 kernelbase",
+  "LPVOID",
+  "HANDLE hHeap, DWORD dwFlags, LPVOID lpMem, SIZE_T dwBytes",
+  "heapapi.h"
+ ],
+ "HeapSetInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE HeapHandle, HEAP_INFORMATION_CLASS HeapInformationClass, PVOID HeapInformation, SIZE_T HeapInformationLength",
+  "heapapi.h"
+ ],
+ "HeapSize": [
+  "kernel32 kernelbase",
+  "SIZE_T",
+  "HANDLE hHeap, DWORD dwFlags, LPCVOID lpMem",
+  "heapapi.h"
+ ],
+ "HeapSummary": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hHeap, DWORD dwFlags, LPHEAP_SUMMARY lpSummary",
+  "heapapi.h"
+ ],
+ "HeapUnlock": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hHeap",
+  "heapapi.h"
+ ],
+ "HeapValidate": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hHeap, DWORD dwFlags, LPCVOID lpMem",
+  "heapapi.h"
+ ],
+ "HeapWalk": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hHeap, LPPROCESS_HEAP_ENTRY lpEntry",
+  "heapapi.h"
+ ],
+ "HideCaret": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "HiliteMenuItem": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, HMENU hMenu, UINT uIDHiliteItem, UINT uHilite",
+  "winuser.h"
+ ],
+ "InSendMessage": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "InSendMessageEx": [
+  "user32",
+  "DWORD",
+  "LPVOID lpReserved",
+  "winuser.h"
+ ],
+ "InheritWindowMonitor": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, HWND hwndInherit",
+  "winuser.h"
+ ],
+ "InitOnceBeginInitialize": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPINIT_ONCE lpInitOnce, DWORD dwFlags, PBOOL fPending, LPVOID* lpContext",
+  "synchapi.h"
+ ],
+ "InitOnceComplete": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPINIT_ONCE lpInitOnce, DWORD dwFlags, LPVOID lpContext",
+  "synchapi.h"
+ ],
+ "InitOnceInitialize": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PINIT_ONCE InitOnce",
+  "synchapi.h"
+ ],
+ "InitializeConditionVariable": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PCONDITION_VARIABLE ConditionVariable",
+  "synchapi.h"
+ ],
+ "InitializeCriticalSection": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPCRITICAL_SECTION lpCriticalSection",
+  "synchapi.h"
+ ],
+ "InitializeCriticalSectionAndSpinCount": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCRITICAL_SECTION lpCriticalSection, DWORD dwSpinCount",
+  "synchapi.h"
+ ],
+ "InitializeCriticalSectionEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCRITICAL_SECTION lpCriticalSection, DWORD dwSpinCount, DWORD Flags",
+  "synchapi.h"
+ ],
+ "InitializeProcThreadAttributeList": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPPROC_THREAD_ATTRIBUTE_LIST lpAttributeList, DWORD dwAttributeCount, DWORD dwFlags, PSIZE_T lpSize",
+  "processthreadsapi.h"
+ ],
+ "InitializeSRWLock": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PSRWLOCK SRWLock",
+  "synchapi.h"
+ ],
+ "InitializeSynchronizationBarrier": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPSYNCHRONIZATION_BARRIER lpBarrier, LONG lTotalThreads, LONG lSpinCount",
+  "synchapi.h"
+ ],
+ "InitializeTouchInjection": [
+  "user32",
+  "BOOL",
+  "UINT32 maxCount, DWORD dwMode",
+  "winuser.h"
+ ],
+ "InitiateShutdownA": [
+  "advapi32 sechost",
+  "DWORD",
+  "LPSTR lpMachineName, LPSTR lpMessage, DWORD dwGracePeriod, DWORD dwShutdownFlags, DWORD dwReason",
+  "winreg.h"
+ ],
+ "InitiateShutdownW": [
+  "advapi32 sechost",
+  "DWORD",
+  "LPWSTR lpMachineName, LPWSTR lpMessage, DWORD dwGracePeriod, DWORD dwShutdownFlags, DWORD dwReason",
+  "winreg.h"
+ ],
+ "InitiateSystemShutdownA": [
+  "advapi32 sechost",
+  "BOOL",
+  "LPSTR lpMachineName, LPSTR lpMessage, DWORD dwTimeout, BOOL bForceAppsClosed, BOOL bRebootAfterShutdown",
+  "winreg.h"
+ ],
+ "InitiateSystemShutdownExA": [
+  "advapi32 sechost",
+  "BOOL",
+  "LPSTR lpMachineName, LPSTR lpMessage, DWORD dwTimeout, BOOL bForceAppsClosed, BOOL bRebootAfterShutdown, DWORD dwReason",
+  "winreg.h"
+ ],
+ "InitiateSystemShutdownExW": [
+  "advapi32 sechost",
+  "BOOL",
+  "LPWSTR lpMachineName, LPWSTR lpMessage, DWORD dwTimeout, BOOL bForceAppsClosed, BOOL bRebootAfterShutdown, DWORD dwReason",
+  "winreg.h"
+ ],
+ "InitiateSystemShutdownW": [
+  "advapi32 sechost",
+  "BOOL",
+  "LPWSTR lpMachineName, LPWSTR lpMessage, DWORD dwTimeout, BOOL bForceAppsClosed, BOOL bRebootAfterShutdown",
+  "winreg.h"
+ ],
+ "InjectSyntheticPointerInput": [
+  "user32",
+  "BOOL",
+  "HSYNTHETICPOINTERDEVICE device, CONST POINTER_TYPE_INFO* pointerInfo, UINT32 count",
+  "winuser.h"
+ ],
+ "InjectTouchInput": [
+  "user32",
+  "BOOL",
+  "UINT32 count, CONST POINTER_TOUCH_INFO *contacts",
+  "winuser.h"
+ ],
+ "InsertMenuA": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uPosition, UINT uFlags, UINT_PTR uIDNewItem, LPCSTR lpNewItem",
+  "winuser.h"
+ ],
+ "InsertMenuItemA": [
+  "user32",
+  "BOOL",
+  "HMENU hmenu, UINT item, BOOL fByPosition, LPCMENUITEMINFOA lpmi",
+  "winuser.h"
+ ],
+ "InsertMenuItemW": [
+  "user32",
+  "BOOL",
+  "HMENU hmenu, UINT item, BOOL fByPosition, LPCMENUITEMINFOW lpmi",
+  "winuser.h"
+ ],
+ "InsertMenuW": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uPosition, UINT uFlags, UINT_PTR uIDNewItem, LPCWSTR lpNewItem",
+  "winuser.h"
+ ],
+ "InstallELAMCertificateInfo": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE ELAMFile",
+  "sysinfoapi.h"
+ ],
+ "IntersectRect": [
+  "user32",
+  "BOOL",
+  "LPRECT lprcDst, CONST RECT *lprcSrc1, CONST RECT *lprcSrc2",
+  "winuser.h"
+ ],
+ "InvalidateRect": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, CONST RECT *lpRect, BOOL bErase",
+  "winuser.h"
+ ],
+ "InvalidateRgn": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, HRGN hRgn, BOOL bErase",
+  "winuser.h"
+ ],
+ "InvertRect": [
+  "user32",
+  "BOOL",
+  "HDC hDC, CONST RECT *lprc",
+  "winuser.h"
+ ],
+ "IsCharAlphaA": [
+  "user32",
+  "BOOL",
+  "CHAR ch",
+  "winuser.h"
+ ],
+ "IsCharAlphaNumericA": [
+  "user32",
+  "BOOL",
+  "CHAR ch",
+  "winuser.h"
+ ],
+ "IsCharAlphaNumericW": [
+  "user32",
+  "BOOL",
+  "WCHAR ch",
+  "winuser.h"
+ ],
+ "IsCharAlphaW": [
+  "user32",
+  "BOOL",
+  "WCHAR ch",
+  "winuser.h"
+ ],
+ "IsCharLowerA": [
+  "user32",
+  "BOOL",
+  "CHAR ch",
+  "winuser.h"
+ ],
+ "IsCharLowerW": [
+  "user32",
+  "BOOL",
+  "WCHAR ch",
+  "winuser.h"
+ ],
+ "IsCharUpperA": [
+  "user32",
+  "BOOL",
+  "CHAR ch",
+  "winuser.h"
+ ],
+ "IsCharUpperW": [
+  "user32",
+  "BOOL",
+  "WCHAR ch",
+  "winuser.h"
+ ],
+ "IsChild": [
+  "user32",
+  "BOOL",
+  "HWND hWndParent, HWND hWnd",
+  "winuser.h"
+ ],
+ "IsClipboardFormatAvailable": [
+  "user32",
+  "BOOL",
+  "UINT format",
+  "winuser.h"
+ ],
+ "IsDialogMessageA": [
+  "user32",
+  "BOOL",
+  "HWND hDlg, LPMSG lpMsg",
+  "winuser.h"
+ ],
+ "IsDialogMessageW": [
+  "user32",
+  "BOOL",
+  "HWND hDlg, LPMSG lpMsg",
+  "winuser.h"
+ ],
+ "IsGUIThread": [
+  "user32",
+  "BOOL",
+  "BOOL bConvert",
+  "winuser.h"
+ ],
+ "IsHungAppWindow": [
+  "user32",
+  "BOOL",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "IsIconic": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "IsImmersiveProcess": [
+  "user32",
+  "BOOL",
+  "HANDLE hProcess",
+  "winuser.h"
+ ],
+ "IsInterceptWindow": [
+  "user32",
+  "BOOL",
+  "HWND topLevelWindow, BOOL* isIntercept",
+  "winuser.h"
+ ],
+ "IsMenu": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu",
+  "winuser.h"
+ ],
+ "IsMouseInPointerEnabled": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "IsProcessCritical": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, PBOOL Critical",
+  "processthreadsapi.h"
+ ],
+ "IsProcessDPIAware": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "IsProcessorFeaturePresent": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD ProcessorFeature",
+  "processthreadsapi.h"
+ ],
+ "IsRectEmpty": [
+  "user32",
+  "BOOL",
+  "CONST RECT *lprc",
+  "winuser.h"
+ ],
+ "IsTouchWindow": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, PULONG pulFlags",
+  "winuser.h"
+ ],
+ "IsUserCetAvailableInEnvironment": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD UserCetEnvironment",
+  "sysinfoapi.h"
+ ],
+ "IsValidDpiAwarenessContext": [
+  "user32",
+  "BOOL",
+  "DPI_AWARENESS_CONTEXT value",
+  "winuser.h"
+ ],
+ "IsWinEventHookInstalled": [
+  "user32",
+  "BOOL",
+  "DWORD event",
+  "winuser.h"
+ ],
+ "IsWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "IsWindowArranged": [
+  "user32",
+  "BOOL",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "IsWindowEnabled": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "IsWindowUnicode": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "IsWindowVisible": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "IsWow64Message": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "IsZoomed": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "KillTimer": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, UINT_PTR uIDEvent",
+  "winuser.h"
+ ],
+ "LeaveCriticalSection": [
+  "kernel32 kernelbase",
+  "VOID",
+  "LPCRITICAL_SECTION lpCriticalSection",
+  "synchapi.h"
+ ],
+ "LoadAcceleratorsA": [
+  "user32",
+  "HACCEL",
+  "HINSTANCE hInstance, LPCSTR lpTableName",
+  "winuser.h"
+ ],
+ "LoadAcceleratorsW": [
+  "user32",
+  "HACCEL",
+  "HINSTANCE hInstance, LPCWSTR lpTableName",
+  "winuser.h"
+ ],
+ "LoadBitmapA": [
+  "user32",
+  "HBITMAP",
+  "HINSTANCE hInstance, LPCSTR lpBitmapName",
+  "winuser.h"
+ ],
+ "LoadBitmapW": [
+  "user32",
+  "HBITMAP",
+  "HINSTANCE hInstance, LPCWSTR lpBitmapName",
+  "winuser.h"
+ ],
+ "LoadCursorA": [
+  "user32",
+  "HCURSOR",
+  "HINSTANCE hInstance, LPCSTR lpCursorName",
+  "winuser.h"
+ ],
+ "LoadCursorFromFileA": [
+  "user32",
+  "HCURSOR",
+  "LPCSTR lpFileName",
+  "winuser.h"
+ ],
+ "LoadCursorFromFileW": [
+  "user32",
+  "HCURSOR",
+  "LPCWSTR lpFileName",
+  "winuser.h"
+ ],
+ "LoadCursorW": [
+  "user32",
+  "HCURSOR",
+  "HINSTANCE hInstance, LPCWSTR lpCursorName",
+  "winuser.h"
+ ],
+ "LoadIconA": [
+  "user32",
+  "HICON",
+  "HINSTANCE hInstance, LPCSTR lpIconName",
+  "winuser.h"
+ ],
+ "LoadIconW": [
+  "user32",
+  "HICON",
+  "HINSTANCE hInstance, LPCWSTR lpIconName",
+  "winuser.h"
+ ],
+ "LoadKeyboardLayoutA": [
+  "user32",
+  "HKL",
+  "LPCSTR pwszKLID, UINT Flags",
+  "winuser.h"
+ ],
+ "LoadKeyboardLayoutW": [
+  "user32",
+  "HKL",
+  "LPCWSTR pwszKLID, UINT Flags",
+  "winuser.h"
+ ],
+ "LoadLibraryA": [
+  "kernel32 kernelbase",
+  "HMODULE",
+  "LPCSTR lpLibFileName",
+  "libloaderapi.h"
+ ],
+ "LoadLibraryExA": [
+  "kernel32 kernelbase",
+  "HMODULE",
+  "LPCSTR lpLibFileName, HANDLE hFile, DWORD dwFlags",
+  "libloaderapi.h"
+ ],
+ "LoadLibraryExW": [
+  "kernel32 kernelbase",
+  "HMODULE",
+  "LPCWSTR lpLibFileName, HANDLE hFile, DWORD dwFlags",
+  "libloaderapi.h"
+ ],
+ "LoadLibraryW": [
+  "kernel32 kernelbase",
+  "HMODULE",
+  "LPCWSTR lpLibFileName",
+  "libloaderapi.h"
+ ],
+ "LoadMenuA": [
+  "user32",
+  "HMENU",
+  "HINSTANCE hInstance, LPCSTR lpMenuName",
+  "winuser.h"
+ ],
+ "LoadMenuIndirectA": [
+  "user32",
+  "HMENU",
+  "CONST MENUTEMPLATEA *lpMenuTemplate",
+  "winuser.h"
+ ],
+ "LoadMenuIndirectW": [
+  "user32",
+  "HMENU",
+  "CONST MENUTEMPLATEW *lpMenuTemplate",
+  "winuser.h"
+ ],
+ "LoadMenuW": [
+  "user32",
+  "HMENU",
+  "HINSTANCE hInstance, LPCWSTR lpMenuName",
+  "winuser.h"
+ ],
+ "LoadResource": [
+  "kernel32 kernelbase",
+  "HGLOBAL",
+  "HMODULE hModule, HRSRC hResInfo",
+  "libloaderapi.h"
+ ],
+ "LocalFileTimeToFileTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST FILETIME* lpLocalFileTime, LPFILETIME lpFileTime",
+  "fileapi.h"
+ ],
+ "LocalFileTimeToLocalSystemTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST TIME_ZONE_INFORMATION* timeZoneInformation, CONST FILETIME* localFileTime, SYSTEMTIME* localSystemTime",
+  "timezoneapi.h"
+ ],
+ "LocalSystemTimeToLocalFileTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST TIME_ZONE_INFORMATION* timeZoneInformation, CONST SYSTEMTIME* localSystemTime, FILETIME* localFileTime",
+  "timezoneapi.h"
+ ],
+ "LockFile": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, DWORD dwFileOffsetLow, DWORD dwFileOffsetHigh, DWORD nNumberOfBytesToLockLow, DWORD nNumberOfBytesToLockHigh",
+  "fileapi.h"
+ ],
+ "LockFileEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, DWORD dwFlags, DWORD dwReserved, DWORD nNumberOfBytesToLockLow, DWORD nNumberOfBytesToLockHigh, LPOVERLAPPED lpOverlapped",
+  "fileapi.h"
+ ],
+ "LockResource": [
+  "kernel32 kernelbase",
+  "LPVOID",
+  "HGLOBAL hResData",
+  "libloaderapi.h"
+ ],
+ "LockServiceDatabase": [
+  "advapi32 sechost",
+  "SC_LOCK",
+  "SC_HANDLE hSCManager",
+  "winsvc.h"
+ ],
+ "LockSetForegroundWindow": [
+  "user32",
+  "BOOL",
+  "UINT uLockCode",
+  "winuser.h"
+ ],
+ "LockWindowUpdate": [
+  "user32",
+  "BOOL",
+  "HWND hWndLock",
+  "winuser.h"
+ ],
+ "LockWorkStation": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "LogicalToPhysicalPoint": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "LogicalToPhysicalPointForPerMonitorDPI": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "MapDialogRect": [
+  "user32",
+  "BOOL",
+  "HWND hDlg, LPRECT lpRect",
+  "winuser.h"
+ ],
+ "MapVirtualKeyA": [
+  "user32",
+  "UINT",
+  "UINT uCode, UINT uMapType",
+  "winuser.h"
+ ],
+ "MapVirtualKeyExA": [
+  "user32",
+  "UINT",
+  "UINT uCode, UINT uMapType, HKL dwhkl",
+  "winuser.h"
+ ],
+ "MapVirtualKeyExW": [
+  "user32",
+  "UINT",
+  "UINT uCode, UINT uMapType, HKL dwhkl",
+  "winuser.h"
+ ],
+ "MapVirtualKeyW": [
+  "user32",
+  "UINT",
+  "UINT uCode, UINT uMapType",
+  "winuser.h"
+ ],
+ "MessageBeep": [
+  "user32",
+  "BOOL",
+  "UINT uType",
+  "winuser.h"
+ ],
+ "ModifyMenuA": [
+  "user32",
+  "BOOL",
+  "HMENU hMnu, UINT uPosition, UINT uFlags, UINT_PTR uIDNewItem, LPCSTR lpNewItem",
+  "winuser.h"
+ ],
+ "ModifyMenuW": [
+  "user32",
+  "BOOL",
+  "HMENU hMnu, UINT uPosition, UINT uFlags, UINT_PTR uIDNewItem, LPCWSTR lpNewItem",
+  "winuser.h"
+ ],
+ "MonitorFromPoint": [
+  "user32",
+  "HMONITOR",
+  "POINT pt, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "MonitorFromRect": [
+  "user32",
+  "HMONITOR",
+  "LPCRECT lprc, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "MonitorFromWindow": [
+  "user32",
+  "HMONITOR",
+  "HWND hwnd, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "MsgWaitForMultipleObjects": [
+  "user32",
+  "DWORD",
+  "DWORD nCount, CONST HANDLE *pHandles, BOOL fWaitAll, DWORD dwMilliseconds, DWORD dwWakeMask",
+  "winuser.h"
+ ],
+ "MsgWaitForMultipleObjectsEx": [
+  "user32",
+  "DWORD",
+  "DWORD nCount, CONST HANDLE *pHandles, DWORD dwMilliseconds, DWORD dwWakeMask, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "NeedCurrentDirectoryForExePathA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR ExeName",
+  "processenv.h"
+ ],
+ "NeedCurrentDirectoryForExePathW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR ExeName",
+  "processenv.h"
+ ],
+ "NotifyBootConfigStatus": [
+  "advapi32 sechost",
+  "BOOL",
+  "BOOL BootAcceptable",
+  "winsvc.h"
+ ],
+ "NotifyServiceStatusChangeA": [
+  "advapi32 sechost",
+  "DWORD",
+  "SC_HANDLE hService, DWORD dwNotifyMask, PSERVICE_NOTIFYA pNotifyBuffer",
+  "winsvc.h"
+ ],
+ "NotifyServiceStatusChangeW": [
+  "advapi32 sechost",
+  "DWORD",
+  "SC_HANDLE hService, DWORD dwNotifyMask, PSERVICE_NOTIFYW pNotifyBuffer",
+  "winsvc.h"
+ ],
+ "NotifyWinEvent": [
+  "user32",
+  "VOID",
+  "DWORD event, HWND hwnd, LONG idObject, LONG idChild",
+  "winuser.h"
+ ],
+ "OemKeyScan": [
+  "user32",
+  "DWORD",
+  "WORD wOemChar",
+  "winuser.h"
+ ],
+ "OemToCharBuffA": [
+  "user32",
+  "BOOL",
+  "LPCSTR lpszSrc, LPSTR lpszDst, DWORD cchDstLength",
+  "winuser.h"
+ ],
+ "OemToCharBuffW": [
+  "user32",
+  "BOOL",
+  "LPCSTR lpszSrc, LPWSTR lpszDst, DWORD cchDstLength",
+  "winuser.h"
+ ],
+ "OpenClipboard": [
+  "user32",
+  "BOOL",
+  "HWND hWndNewOwner",
+  "winuser.h"
+ ],
+ "OpenDesktopA": [
+  "user32",
+  "HDESK",
+  "LPCSTR lpszDesktop, DWORD dwFlags, BOOL fInherit, ACCESS_MASK dwDesiredAccess",
+  "winuser.h"
+ ],
+ "OpenDesktopW": [
+  "user32",
+  "HDESK",
+  "LPCWSTR lpszDesktop, DWORD dwFlags, BOOL fInherit, ACCESS_MASK dwDesiredAccess",
+  "winuser.h"
+ ],
+ "OpenEventA": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD dwDesiredAccess, BOOL bInheritHandle, LPCSTR lpName",
+  "synchapi.h"
+ ],
+ "OpenEventW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD dwDesiredAccess, BOOL bInheritHandle, LPCWSTR lpName",
+  "synchapi.h"
+ ],
+ "OpenIcon": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "OpenInputDesktop": [
+  "user32",
+  "HDESK",
+  "DWORD dwFlags, BOOL fInherit, ACCESS_MASK dwDesiredAccess",
+  "winuser.h"
+ ],
+ "OpenMutexW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD dwDesiredAccess, BOOL bInheritHandle, LPCWSTR lpName",
+  "synchapi.h"
+ ],
+ "OpenProcess": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD dwDesiredAccess, BOOL bInheritHandle, DWORD dwProcessId",
+  "processthreadsapi.h"
+ ],
+ "OpenProcessToken": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE ProcessHandle, DWORD DesiredAccess, PHANDLE TokenHandle",
+  "processthreadsapi.h"
+ ],
+ "OpenSCManagerA": [
+  "advapi32 sechost",
+  "SC_HANDLE",
+  "LPCSTR lpMachineName, LPCSTR lpDatabaseName, DWORD dwDesiredAccess",
+  "winsvc.h"
+ ],
+ "OpenSCManagerW": [
+  "advapi32 sechost",
+  "SC_HANDLE",
+  "LPCWSTR lpMachineName, LPCWSTR lpDatabaseName, DWORD dwDesiredAccess",
+  "winsvc.h"
+ ],
+ "OpenSemaphoreW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD dwDesiredAccess, BOOL bInheritHandle, LPCWSTR lpName",
+  "synchapi.h"
+ ],
+ "OpenServiceA": [
+  "advapi32 sechost",
+  "SC_HANDLE",
+  "SC_HANDLE hSCManager, LPCSTR lpServiceName, DWORD dwDesiredAccess",
+  "winsvc.h"
+ ],
+ "OpenServiceW": [
+  "advapi32 sechost",
+  "SC_HANDLE",
+  "SC_HANDLE hSCManager, LPCWSTR lpServiceName, DWORD dwDesiredAccess",
+  "winsvc.h"
+ ],
+ "OpenThread": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD dwDesiredAccess, BOOL bInheritHandle, DWORD dwThreadId",
+  "processthreadsapi.h"
+ ],
+ "OpenThreadToken": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE ThreadHandle, DWORD DesiredAccess, BOOL OpenAsSelf, PHANDLE TokenHandle",
+  "processthreadsapi.h"
+ ],
+ "OpenWaitableTimerW": [
+  "kernel32 kernelbase",
+  "HANDLE",
+  "DWORD dwDesiredAccess, BOOL bInheritHandle, LPCWSTR lpTimerName",
+  "synchapi.h"
+ ],
+ "OpenWindowStationA": [
+  "user32",
+  "HWINSTA",
+  "LPCSTR lpszWinSta, BOOL fInherit, ACCESS_MASK dwDesiredAccess",
+  "winuser.h"
+ ],
+ "OpenWindowStationW": [
+  "user32",
+  "HWINSTA",
+  "LPCWSTR lpszWinSta, BOOL fInherit, ACCESS_MASK dwDesiredAccess",
+  "winuser.h"
+ ],
+ "PackTouchHitTestingProximityEvaluation": [
+  "user32",
+  "LRESULT",
+  "const TOUCH_HIT_TESTING_INPUT *pHitTestingInput, const TOUCH_HIT_TESTING_PROXIMITY_EVALUATION *pProximityEval",
+  "winuser.h"
+ ],
+ "PaintDesktop": [
+  "user32",
+  "BOOL",
+  "HDC hdc",
+  "winuser.h"
+ ],
+ "PeekMessageA": [
+  "user32",
+  "BOOL",
+  "LPMSG lpMsg, HWND hWnd, UINT wMsgFilterMin, UINT wMsgFilterMax, UINT wRemoveMsg",
+  "winuser.h"
+ ],
+ "PeekMessageW": [
+  "user32",
+  "BOOL",
+  "LPMSG lpMsg, HWND hWnd, UINT wMsgFilterMin, UINT wMsgFilterMax, UINT wRemoveMsg",
+  "winuser.h"
+ ],
+ "PhysicalToLogicalPoint": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "PhysicalToLogicalPointForPerMonitorDPI": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "PostMessageA": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "PostMessageW": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "PostThreadMessageA": [
+  "user32",
+  "BOOL",
+  "DWORD idThread, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "PostThreadMessageW": [
+  "user32",
+  "BOOL",
+  "DWORD idThread, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "PrintWindow": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, HDC hdcBlt, UINT nFlags",
+  "winuser.h"
+ ],
+ "ProcessIdToSessionId": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwProcessId, DWORD* pSessionId",
+  "processthreadsapi.h"
+ ],
+ "PtInRect": [
+  "user32",
+  "BOOL",
+  "CONST RECT *lprc, POINT pt",
+  "winuser.h"
+ ],
+ "QueryDosDeviceW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpDeviceName, LPWSTR lpTargetPath, DWORD ucchMax",
+  "fileapi.h"
+ ],
+ "QueryPerformanceCounter": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LARGE_INTEGER* lpPerformanceCount",
+  "profileapi.h"
+ ],
+ "QueryPerformanceFrequency": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LARGE_INTEGER* lpFrequency",
+  "profileapi.h"
+ ],
+ "QueryProcessAffinityUpdateMode": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, LPDWORD lpdwFlags",
+  "processthreadsapi.h"
+ ],
+ "QueryProtectedPolicy": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCGUID PolicyGuid, PULONG_PTR PolicyValue",
+  "processthreadsapi.h"
+ ],
+ "QueryServiceConfig2A": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwInfoLevel, LPBYTE lpBuffer, DWORD cbBufSize, LPDWORD pcbBytesNeeded",
+  "winsvc.h"
+ ],
+ "QueryServiceConfig2W": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwInfoLevel, LPBYTE lpBuffer, DWORD cbBufSize, LPDWORD pcbBytesNeeded",
+  "winsvc.h"
+ ],
+ "QueryServiceConfigA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, LPQUERY_SERVICE_CONFIGA lpServiceConfig, DWORD cbBufSize, LPDWORD pcbBytesNeeded",
+  "winsvc.h"
+ ],
+ "QueryServiceConfigW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, LPQUERY_SERVICE_CONFIGW lpServiceConfig, DWORD cbBufSize, LPDWORD pcbBytesNeeded",
+  "winsvc.h"
+ ],
+ "QueryServiceLockStatusA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, LPQUERY_SERVICE_LOCK_STATUSA lpLockStatus, DWORD cbBufSize, LPDWORD pcbBytesNeeded",
+  "winsvc.h"
+ ],
+ "QueryServiceLockStatusW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hSCManager, LPQUERY_SERVICE_LOCK_STATUSW lpLockStatus, DWORD cbBufSize, LPDWORD pcbBytesNeeded",
+  "winsvc.h"
+ ],
+ "QueryServiceObjectSecurity": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, SECURITY_INFORMATION dwSecurityInformation, PSECURITY_DESCRIPTOR lpSecurityDescriptor, DWORD cbBufSize, LPDWORD pcbBytesNeeded",
+  "winsvc.h"
+ ],
+ "QueryServiceStatus": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, LPSERVICE_STATUS lpServiceStatus",
+  "winsvc.h"
+ ],
+ "QueryServiceStatusEx": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, SC_STATUS_TYPE InfoLevel, LPBYTE lpBuffer, DWORD cbBufSize, LPDWORD pcbBytesNeeded",
+  "winsvc.h"
+ ],
+ "QueueUserAPC": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "PAPCFUNC pfnAPC, HANDLE hThread, ULONG_PTR dwData",
+  "processthreadsapi.h"
+ ],
+ "QueueUserAPC2": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PAPCFUNC ApcRoutine, HANDLE Thread, ULONG_PTR Data, QUEUE_USER_APC_FLAGS Flags",
+  "processthreadsapi.h"
+ ],
+ "RaiseException": [
+  "kernel32 kernelbase",
+  "VOID",
+  "DWORD dwExceptionCode, DWORD dwExceptionFlags, DWORD nNumberOfArguments, CONST ULONG_PTR* lpArguments",
+  "errhandlingapi.h"
+ ],
+ "RaiseFailFastException": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PEXCEPTION_RECORD pExceptionRecord, PCONTEXT pContextRecord, DWORD dwFlags",
+  "errhandlingapi.h"
+ ],
+ "ReadFile": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LPVOID lpBuffer, DWORD nNumberOfBytesToRead, LPDWORD lpNumberOfBytesRead, LPOVERLAPPED lpOverlapped",
+  "fileapi.h"
+ ],
+ "ReadFileEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LPVOID lpBuffer, DWORD nNumberOfBytesToRead, LPOVERLAPPED lpOverlapped, LPOVERLAPPED_COMPLETION_ROUTINE lpCompletionRoutine",
+  "fileapi.h"
+ ],
+ "RealChildWindowFromPoint": [
+  "user32",
+  "HWND",
+  "HWND hwndParent, POINT ptParentClientCoords",
+  "winuser.h"
+ ],
+ "RealGetWindowClassA": [
+  "user32",
+  "UINT",
+  "HWND hwnd, LPSTR ptszClassName, UINT cchClassNameMax",
+  "winuser.h"
+ ],
+ "RealGetWindowClassW": [
+  "user32",
+  "UINT",
+  "HWND hwnd, LPWSTR ptszClassName, UINT cchClassNameMax",
+  "winuser.h"
+ ],
+ "RedrawWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, CONST RECT *lprcUpdate, HRGN hrgnUpdate, UINT flags",
+  "winuser.h"
+ ],
+ "RegCloseKey": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey",
+  "winreg.h"
+ ],
+ "RegConnectRegistryA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "LPCSTR lpMachineName, HKEY hKey, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegConnectRegistryExA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "LPCSTR lpMachineName, HKEY hKey, ULONG Flags, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegConnectRegistryExW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "LPCWSTR lpMachineName, HKEY hKey, ULONG Flags, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegConnectRegistryW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "LPCWSTR lpMachineName, HKEY hKey, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegCopyTreeA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKeySrc, LPCSTR lpSubKey, HKEY hKeyDest",
+  "winreg.h"
+ ],
+ "RegCopyTreeW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKeySrc, LPCWSTR lpSubKey, HKEY hKeyDest",
+  "winreg.h"
+ ],
+ "RegCreateKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegCreateKeyExA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, DWORD Reserved, LPSTR lpClass, DWORD dwOptions, REGSAM samDesired, CONST LPSECURITY_ATTRIBUTES lpSecurityAttributes, PHKEY phkResult, LPDWORD lpdwDisposition",
+  "winreg.h"
+ ],
+ "RegCreateKeyExW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, DWORD Reserved, LPWSTR lpClass, DWORD dwOptions, REGSAM samDesired, CONST LPSECURITY_ATTRIBUTES lpSecurityAttributes, PHKEY phkResult, LPDWORD lpdwDisposition",
+  "winreg.h"
+ ],
+ "RegCreateKeyTransactedA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, DWORD Reserved, LPSTR lpClass, DWORD dwOptions, REGSAM samDesired, CONST LPSECURITY_ATTRIBUTES lpSecurityAttributes, PHKEY phkResult, LPDWORD lpdwDisposition, HANDLE hTransaction, PVOID pExtendedParemeter",
+  "winreg.h"
+ ],
+ "RegCreateKeyTransactedW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, DWORD Reserved, LPWSTR lpClass, DWORD dwOptions, REGSAM samDesired, CONST LPSECURITY_ATTRIBUTES lpSecurityAttributes, PHKEY phkResult, LPDWORD lpdwDisposition, HANDLE hTransaction, PVOID pExtendedParemeter",
+  "winreg.h"
+ ],
+ "RegCreateKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegDeleteKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey",
+  "winreg.h"
+ ],
+ "RegDeleteKeyExA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, REGSAM samDesired, DWORD Reserved",
+  "winreg.h"
+ ],
+ "RegDeleteKeyExW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, REGSAM samDesired, DWORD Reserved",
+  "winreg.h"
+ ],
+ "RegDeleteKeyTransactedA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, REGSAM samDesired, DWORD Reserved, HANDLE hTransaction, PVOID pExtendedParameter",
+  "winreg.h"
+ ],
+ "RegDeleteKeyTransactedW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, REGSAM samDesired, DWORD Reserved, HANDLE hTransaction, PVOID pExtendedParameter",
+  "winreg.h"
+ ],
+ "RegDeleteKeyValueA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, LPCSTR lpValueName",
+  "winreg.h"
+ ],
+ "RegDeleteKeyValueW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, LPCWSTR lpValueName",
+  "winreg.h"
+ ],
+ "RegDeleteKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey",
+  "winreg.h"
+ ],
+ "RegDeleteTreeA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey",
+  "winreg.h"
+ ],
+ "RegDeleteTreeW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey",
+  "winreg.h"
+ ],
+ "RegDeleteValueA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpValueName",
+  "winreg.h"
+ ],
+ "RegDeleteValueW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpValueName",
+  "winreg.h"
+ ],
+ "RegDisablePredefinedCache": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "",
+  "winreg.h"
+ ],
+ "RegDisablePredefinedCacheEx": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "",
+  "winreg.h"
+ ],
+ "RegDisableReflectionKey": [
+  "advapi32 sechost",
+  "LONG",
+  "HKEY hBase",
+  "winreg.h"
+ ],
+ "RegEnableReflectionKey": [
+  "advapi32 sechost",
+  "LONG",
+  "HKEY hBase",
+  "winreg.h"
+ ],
+ "RegEnumKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, DWORD dwIndex, LPSTR lpName, DWORD cchName",
+  "winreg.h"
+ ],
+ "RegEnumKeyExA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, DWORD dwIndex, LPSTR lpName, LPDWORD lpcchName, LPDWORD lpReserved, LPSTR lpClass, LPDWORD lpcchClass, PFILETIME lpftLastWriteTime",
+  "winreg.h"
+ ],
+ "RegEnumKeyExW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, DWORD dwIndex, LPWSTR lpName, LPDWORD lpcchName, LPDWORD lpReserved, LPWSTR lpClass, LPDWORD lpcchClass, PFILETIME lpftLastWriteTime",
+  "winreg.h"
+ ],
+ "RegEnumKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, DWORD dwIndex, LPWSTR lpName, DWORD cchName",
+  "winreg.h"
+ ],
+ "RegFlushKey": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey",
+  "winreg.h"
+ ],
+ "RegGetKeySecurity": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, SECURITY_INFORMATION SecurityInformation, PSECURITY_DESCRIPTOR pSecurityDescriptor, LPDWORD lpcbSecurityDescriptor",
+  "winreg.h"
+ ],
+ "RegLoadAppKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "LPCSTR lpFile, PHKEY phkResult, REGSAM samDesired, DWORD dwOptions, DWORD Reserved",
+  "winreg.h"
+ ],
+ "RegLoadAppKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "LPCWSTR lpFile, PHKEY phkResult, REGSAM samDesired, DWORD dwOptions, DWORD Reserved",
+  "winreg.h"
+ ],
+ "RegLoadKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, LPCSTR lpFile",
+  "winreg.h"
+ ],
+ "RegLoadKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, LPCWSTR lpFile",
+  "winreg.h"
+ ],
+ "RegLoadMUIStringA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR pszValue, LPSTR pszOutBuf, DWORD cbOutBuf, LPDWORD pcbData, DWORD Flags, LPCSTR pszDirectory",
+  "winreg.h"
+ ],
+ "RegLoadMUIStringW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR pszValue, LPWSTR pszOutBuf, DWORD cbOutBuf, LPDWORD pcbData, DWORD Flags, LPCWSTR pszDirectory",
+  "winreg.h"
+ ],
+ "RegNotifyChangeKeyValue": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, BOOL bWatchSubtree, DWORD dwNotifyFilter, HANDLE hEvent, BOOL fAsynchronous",
+  "winreg.h"
+ ],
+ "RegOpenCurrentUser": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "REGSAM samDesired, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegOpenKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegOpenKeyExA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, DWORD ulOptions, REGSAM samDesired, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegOpenKeyExW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, DWORD ulOptions, REGSAM samDesired, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegOpenKeyTransactedA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, DWORD ulOptions, REGSAM samDesired, PHKEY phkResult, HANDLE hTransaction, PVOID pExtendedParemeter",
+  "winreg.h"
+ ],
+ "RegOpenKeyTransactedW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, DWORD ulOptions, REGSAM samDesired, PHKEY phkResult, HANDLE hTransaction, PVOID pExtendedParemeter",
+  "winreg.h"
+ ],
+ "RegOpenKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegOpenUserClassesRoot": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HANDLE hToken, DWORD dwOptions, REGSAM samDesired, PHKEY phkResult",
+  "winreg.h"
+ ],
+ "RegOverridePredefKey": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, HKEY hNewHKey",
+  "winreg.h"
+ ],
+ "RegQueryInfoKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPSTR lpClass, LPDWORD lpcchClass, LPDWORD lpReserved, LPDWORD lpcSubKeys, LPDWORD lpcbMaxSubKeyLen, LPDWORD lpcbMaxClassLen, LPDWORD lpcValues, LPDWORD lpcbMaxValueNameLen, LPDWORD lpcbMaxValueLen, LPDWORD lpcbSecurityDescriptor, PFILETIME lpftLastWriteTime",
+  "winreg.h"
+ ],
+ "RegQueryInfoKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPWSTR lpClass, LPDWORD lpcchClass, LPDWORD lpReserved, LPDWORD lpcSubKeys, LPDWORD lpcbMaxSubKeyLen, LPDWORD lpcbMaxClassLen, LPDWORD lpcValues, LPDWORD lpcbMaxValueNameLen, LPDWORD lpcbMaxValueLen, LPDWORD lpcbSecurityDescriptor, PFILETIME lpftLastWriteTime",
+  "winreg.h"
+ ],
+ "RegQueryReflectionKey": [
+  "advapi32 sechost",
+  "LONG",
+  "HKEY hBase, BOOL *bIsReflectionDisabled",
+  "winreg.h"
+ ],
+ "RegRenameKey": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKeyName, LPCWSTR lpNewKeyName",
+  "winreg.h"
+ ],
+ "RegReplaceKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, LPCSTR lpNewFile, LPCSTR lpOldFile",
+  "winreg.h"
+ ],
+ "RegReplaceKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, LPCWSTR lpNewFile, LPCWSTR lpOldFile",
+  "winreg.h"
+ ],
+ "RegRestoreKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpFile, DWORD dwFlags",
+  "winreg.h"
+ ],
+ "RegRestoreKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpFile, DWORD dwFlags",
+  "winreg.h"
+ ],
+ "RegSaveKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpFile, CONST LPSECURITY_ATTRIBUTES lpSecurityAttributes",
+  "winreg.h"
+ ],
+ "RegSaveKeyExA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpFile, CONST LPSECURITY_ATTRIBUTES lpSecurityAttributes, DWORD Flags",
+  "winreg.h"
+ ],
+ "RegSaveKeyExW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpFile, CONST LPSECURITY_ATTRIBUTES lpSecurityAttributes, DWORD Flags",
+  "winreg.h"
+ ],
+ "RegSaveKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpFile, CONST LPSECURITY_ATTRIBUTES lpSecurityAttributes",
+  "winreg.h"
+ ],
+ "RegSetKeySecurity": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, SECURITY_INFORMATION SecurityInformation, PSECURITY_DESCRIPTOR pSecurityDescriptor",
+  "winreg.h"
+ ],
+ "RegSetKeyValueA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, LPCSTR lpValueName, DWORD dwType, LPCVOID lpData, DWORD cbData",
+  "winreg.h"
+ ],
+ "RegSetKeyValueW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, LPCWSTR lpValueName, DWORD dwType, LPCVOID lpData, DWORD cbData",
+  "winreg.h"
+ ],
+ "RegSetValueA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey, DWORD dwType, LPCSTR lpData, DWORD cbData",
+  "winreg.h"
+ ],
+ "RegSetValueExA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpValueName, DWORD Reserved, DWORD dwType, CONST BYTE* lpData, DWORD cbData",
+  "winreg.h"
+ ],
+ "RegSetValueExW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpValueName, DWORD Reserved, DWORD dwType, CONST BYTE* lpData, DWORD cbData",
+  "winreg.h"
+ ],
+ "RegSetValueW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey, DWORD dwType, LPCWSTR lpData, DWORD cbData",
+  "winreg.h"
+ ],
+ "RegUnLoadKeyA": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCSTR lpSubKey",
+  "winreg.h"
+ ],
+ "RegUnLoadKeyW": [
+  "advapi32 sechost",
+  "LSTATUS",
+  "HKEY hKey, LPCWSTR lpSubKey",
+  "winreg.h"
+ ],
+ "RegisterClassA": [
+  "user32",
+  "ATOM",
+  "CONST WNDCLASSA *lpWndClass",
+  "winuser.h"
+ ],
+ "RegisterClassW": [
+  "user32",
+  "ATOM",
+  "CONST WNDCLASSW *lpWndClass",
+  "winuser.h"
+ ],
+ "RegisterClipboardFormatA": [
+  "user32",
+  "UINT",
+  "LPCSTR lpszFormat",
+  "winuser.h"
+ ],
+ "RegisterClipboardFormatW": [
+  "user32",
+  "UINT",
+  "LPCWSTR lpszFormat",
+  "winuser.h"
+ ],
+ "RegisterCloakedNotification": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, BOOL fRegister",
+  "winuser.h"
+ ],
+ "RegisterDeviceNotificationA": [
+  "user32",
+  "HDEVNOTIFY",
+  "HANDLE hRecipient, LPVOID NotificationFilter, DWORD Flags",
+  "winuser.h"
+ ],
+ "RegisterDeviceNotificationW": [
+  "user32",
+  "HDEVNOTIFY",
+  "HANDLE hRecipient, LPVOID NotificationFilter, DWORD Flags",
+  "winuser.h"
+ ],
+ "RegisterForTooltipDismissNotification": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, TOOLTIP_DISMISS_FLAGS tdFlags",
+  "winuser.h"
+ ],
+ "RegisterPointerDeviceNotifications": [
+  "user32",
+  "BOOL",
+  "HWND window, BOOL notifyRange",
+  "winuser.h"
+ ],
+ "RegisterPointerInputTarget": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, POINTER_INPUT_TYPE pointerType",
+  "winuser.h"
+ ],
+ "RegisterPointerInputTargetEx": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, POINTER_INPUT_TYPE pointerType, BOOL fObserve",
+  "winuser.h"
+ ],
+ "RegisterRawInputDevices": [
+  "user32",
+  "BOOL",
+  "PCRAWINPUTDEVICE pRawInputDevices, UINT uiNumDevices, UINT cbSize",
+  "winuser.h"
+ ],
+ "RegisterShellHookWindow": [
+  "user32",
+  "BOOL",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "RegisterTouchHitTestingWindow": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, ULONG value",
+  "winuser.h"
+ ],
+ "RegisterTouchWindow": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, ULONG ulFlags",
+  "winuser.h"
+ ],
+ "RegisterWindowMessageA": [
+  "user32",
+  "UINT",
+  "LPCSTR lpString",
+  "winuser.h"
+ ],
+ "RegisterWindowMessageW": [
+  "user32",
+  "UINT",
+  "LPCWSTR lpString",
+  "winuser.h"
+ ],
+ "ReleaseCapture": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "ReleaseMutex": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hMutex",
+  "synchapi.h"
+ ],
+ "ReleaseSRWLockExclusive": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PSRWLOCK SRWLock",
+  "synchapi.h"
+ ],
+ "ReleaseSRWLockShared": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PSRWLOCK SRWLock",
+  "synchapi.h"
+ ],
+ "ReleaseSemaphore": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hSemaphore, LONG lReleaseCount, LPLONG lpPreviousCount",
+  "synchapi.h"
+ ],
+ "RemoveClipboardFormatListener": [
+  "user32",
+  "BOOL",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "RemoveDirectory2A": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpPathName, DIRECTORY_FLAGS DirectoryFlags",
+  "fileapi.h"
+ ],
+ "RemoveDirectory2W": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpPathName, DIRECTORY_FLAGS DirectoryFlags",
+  "fileapi.h"
+ ],
+ "RemoveDirectoryA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpPathName",
+  "fileapi.h"
+ ],
+ "RemoveDirectoryW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpPathName",
+  "fileapi.h"
+ ],
+ "RemoveDllDirectory": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DLL_DIRECTORY_COOKIE Cookie",
+  "libloaderapi.h"
+ ],
+ "RemoveMenu": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uPosition, UINT uFlags",
+  "winuser.h"
+ ],
+ "RemovePropA": [
+  "user32",
+  "HANDLE",
+  "HWND hWnd, LPCSTR lpString",
+  "winuser.h"
+ ],
+ "RemovePropW": [
+  "user32",
+  "HANDLE",
+  "HWND hWnd, LPCWSTR lpString",
+  "winuser.h"
+ ],
+ "RemoveVectoredContinueHandler": [
+  "kernel32 kernelbase",
+  "ULONG",
+  "PVOID Handle",
+  "errhandlingapi.h"
+ ],
+ "RemoveVectoredExceptionHandler": [
+  "kernel32 kernelbase",
+  "ULONG",
+  "PVOID Handle",
+  "errhandlingapi.h"
+ ],
+ "ReplyMessage": [
+  "user32",
+  "BOOL",
+  "LRESULT lResult",
+  "winuser.h"
+ ],
+ "ResetEvent": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hEvent",
+  "synchapi.h"
+ ],
+ "RestoreLastError": [
+  "kernel32 kernelbase",
+  "VOID",
+  "DWORD dwErrCode",
+  "errhandlingapi.h"
+ ],
+ "ResumeThread": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hThread",
+  "processthreadsapi.h"
+ ],
+ "ScreenToClient": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPPOINT lpPoint",
+  "winuser.h"
+ ],
+ "SearchPathA": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCSTR lpPath, LPCSTR lpFileName, LPCSTR lpExtension, DWORD nBufferLength, LPSTR lpBuffer, LPSTR* lpFilePart",
+  "processenv.h"
+ ],
+ "SearchPathW": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCWSTR lpPath, LPCWSTR lpFileName, LPCWSTR lpExtension, DWORD nBufferLength, LPWSTR lpBuffer, LPWSTR* lpFilePart",
+  "processenv.h"
+ ],
+ "SendMessageA": [
+  "user32",
+  "LRESULT",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "SendMessageCallbackA": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam, SENDASYNCPROC lpResultCallBack, ULONG_PTR dwData",
+  "winuser.h"
+ ],
+ "SendMessageCallbackW": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam, SENDASYNCPROC lpResultCallBack, ULONG_PTR dwData",
+  "winuser.h"
+ ],
+ "SendMessageTimeoutA": [
+  "user32",
+  "LRESULT",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam, UINT fuFlags, UINT uTimeout, PDWORD_PTR lpdwResult",
+  "winuser.h"
+ ],
+ "SendMessageTimeoutW": [
+  "user32",
+  "LRESULT",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam, UINT fuFlags, UINT uTimeout, PDWORD_PTR lpdwResult",
+  "winuser.h"
+ ],
+ "SendMessageW": [
+  "user32",
+  "LRESULT",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "SendNotifyMessageA": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "SendNotifyMessageW": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam",
+  "winuser.h"
+ ],
+ "SetActiveWindow": [
+  "user32",
+  "HWND",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "SetAdditionalForegroundBoostProcesses": [
+  "user32",
+  "BOOL",
+  "HWND topLevelWindow, DWORD processHandleCount, HANDLE *processHandleArray",
+  "winuser.h"
+ ],
+ "SetCapture": [
+  "user32",
+  "HWND",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "SetCaretBlinkTime": [
+  "user32",
+  "BOOL",
+  "UINT uMSeconds",
+  "winuser.h"
+ ],
+ "SetClipboardData": [
+  "user32",
+  "HANDLE",
+  "UINT uFormat, HANDLE hMem",
+  "winuser.h"
+ ],
+ "SetClipboardViewer": [
+  "user32",
+  "HWND",
+  "HWND hWndNewViewer",
+  "winuser.h"
+ ],
+ "SetCoalescableTimer": [
+  "user32",
+  "UINT_PTR",
+  "HWND hWnd, UINT_PTR nIDEvent, UINT uElapse, TIMERPROC lpTimerFunc, ULONG uToleranceDelay",
+  "winuser.h"
+ ],
+ "SetComputerNameA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpComputerName",
+  "sysinfoapi.h"
+ ],
+ "SetComputerNameEx2W": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "COMPUTER_NAME_FORMAT NameType, DWORD Flags, LPCWSTR lpBuffer",
+  "sysinfoapi.h"
+ ],
+ "SetComputerNameExA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "COMPUTER_NAME_FORMAT NameType, LPCSTR lpBuffer",
+  "sysinfoapi.h"
+ ],
+ "SetComputerNameExW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "COMPUTER_NAME_FORMAT NameType, LPCWSTR lpBuffer",
+  "sysinfoapi.h"
+ ],
+ "SetComputerNameW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpComputerName",
+  "sysinfoapi.h"
+ ],
+ "SetCriticalSectionSpinCount": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "LPCRITICAL_SECTION lpCriticalSection, DWORD dwSpinCount",
+  "synchapi.h"
+ ],
+ "SetCurrentDirectoryA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpPathName",
+  "processenv.h"
+ ],
+ "SetCurrentDirectoryW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpPathName",
+  "processenv.h"
+ ],
+ "SetCursor": [
+  "user32",
+  "HCURSOR",
+  "HCURSOR hCursor",
+  "winuser.h"
+ ],
+ "SetDebugErrorLevel": [
+  "user32",
+  "VOID",
+  "DWORD dwLevel",
+  "winuser.h"
+ ],
+ "SetDefaultDllDirectories": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD DirectoryFlags",
+  "libloaderapi.h"
+ ],
+ "SetDialogControlDpiChangeBehavior": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, DIALOG_CONTROL_DPI_CHANGE_BEHAVIORS mask, DIALOG_CONTROL_DPI_CHANGE_BEHAVIORS values",
+  "winuser.h"
+ ],
+ "SetDialogDpiChangeBehavior": [
+  "user32",
+  "BOOL",
+  "HWND hDlg, DIALOG_DPI_CHANGE_BEHAVIORS mask, DIALOG_DPI_CHANGE_BEHAVIORS values",
+  "winuser.h"
+ ],
+ "SetDisplayAutoRotationPreferences": [
+  "user32",
+  "BOOL",
+  "ORIENTATION_PREFERENCE orientation",
+  "winuser.h"
+ ],
+ "SetDisplayConfig": [
+  "user32",
+  "LONG",
+  "UINT32 numPathArrayElements, DISPLAYCONFIG_PATH_INFO* pathArray, UINT32 numModeInfoArrayElements, DISPLAYCONFIG_MODE_INFO* modeInfoArray, UINT32 flags",
+  "winuser.h"
+ ],
+ "SetDynamicTimeZoneInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST DYNAMIC_TIME_ZONE_INFORMATION* lpTimeZoneInformation",
+  "timezoneapi.h"
+ ],
+ "SetEndOfFile": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile",
+  "fileapi.h"
+ ],
+ "SetEnvironmentStringsW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPWCH NewEnvironment",
+  "processenv.h"
+ ],
+ "SetEnvironmentVariableA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpName, LPCSTR lpValue",
+  "processenv.h"
+ ],
+ "SetEnvironmentVariableW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpName, LPCWSTR lpValue",
+  "processenv.h"
+ ],
+ "SetErrorMode": [
+  "kernel32 kernelbase",
+  "UINT",
+  "UINT uMode",
+  "errhandlingapi.h"
+ ],
+ "SetEvent": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hEvent",
+  "synchapi.h"
+ ],
+ "SetFileApisToANSI": [
+  "kernel32 kernelbase",
+  "VOID",
+  "",
+  "fileapi.h"
+ ],
+ "SetFileApisToOEM": [
+  "kernel32 kernelbase",
+  "VOID",
+  "",
+  "fileapi.h"
+ ],
+ "SetFileAttributesA": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCSTR lpFileName, DWORD dwFileAttributes",
+  "fileapi.h"
+ ],
+ "SetFileAttributesW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCWSTR lpFileName, DWORD dwFileAttributes",
+  "fileapi.h"
+ ],
+ "SetFileInformationByHandle": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, FILE_INFO_BY_HANDLE_CLASS FileInformationClass, LPVOID lpFileInformation, DWORD dwBufferSize",
+  "fileapi.h"
+ ],
+ "SetFileIoOverlappedRange": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE FileHandle, PUCHAR OverlappedRangeStart, ULONG Length",
+  "fileapi.h"
+ ],
+ "SetFilePointer": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hFile, LONG lDistanceToMove, PLONG lpDistanceToMoveHigh, DWORD dwMoveMethod",
+  "fileapi.h"
+ ],
+ "SetFilePointerEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LARGE_INTEGER liDistanceToMove, PLARGE_INTEGER lpNewFilePointer, DWORD dwMoveMethod",
+  "fileapi.h"
+ ],
+ "SetFileTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, CONST FILETIME* lpCreationTime, CONST FILETIME* lpLastAccessTime, CONST FILETIME* lpLastWriteTime",
+  "fileapi.h"
+ ],
+ "SetFileValidData": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LONGLONG ValidDataLength",
+  "fileapi.h"
+ ],
+ "SetFocus": [
+  "user32",
+  "HWND",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "SetForegroundWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "SetHandleInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hObject, DWORD dwMask, DWORD dwFlags",
+  "handleapi.h"
+ ],
+ "SetKeyboardState": [
+  "user32",
+  "BOOL",
+  "LPBYTE lpKeyState",
+  "winuser.h"
+ ],
+ "SetLastError": [
+  "kernel32 kernelbase",
+  "VOID",
+  "DWORD dwErrCode",
+  "errhandlingapi.h"
+ ],
+ "SetLastErrorEx": [
+  "user32",
+  "VOID",
+  "DWORD dwErrCode, DWORD dwType",
+  "winuser.h"
+ ],
+ "SetLayeredWindowAttributes": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, COLORREF crKey, BYTE bAlpha, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "SetLocalTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST SYSTEMTIME* lpSystemTime",
+  "sysinfoapi.h"
+ ],
+ "SetMenu": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, HMENU hMenu",
+  "winuser.h"
+ ],
+ "SetMenuDefaultItem": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uItem, UINT fByPos",
+  "winuser.h"
+ ],
+ "SetMenuItemBitmaps": [
+  "user32",
+  "BOOL",
+  "HMENU hMenu, UINT uPosition, UINT uFlags, HBITMAP hBitmapUnchecked, HBITMAP hBitmapChecked",
+  "winuser.h"
+ ],
+ "SetMenuItemInfoA": [
+  "user32",
+  "BOOL",
+  "HMENU hmenu, UINT item, BOOL fByPositon, LPCMENUITEMINFOA lpmii",
+  "winuser.h"
+ ],
+ "SetMenuItemInfoW": [
+  "user32",
+  "BOOL",
+  "HMENU hmenu, UINT item, BOOL fByPositon, LPCMENUITEMINFOW lpmii",
+  "winuser.h"
+ ],
+ "SetMessageExtraInfo": [
+  "user32",
+  "LPARAM",
+  "LPARAM lParam",
+  "winuser.h"
+ ],
+ "SetParent": [
+  "user32",
+  "HWND",
+  "HWND hWndChild, HWND hWndNewParent",
+  "winuser.h"
+ ],
+ "SetPriorityClass": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, DWORD dwPriorityClass",
+  "processthreadsapi.h"
+ ],
+ "SetProcessAffinityUpdateMode": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, DWORD dwFlags",
+  "processthreadsapi.h"
+ ],
+ "SetProcessDPIAware": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "SetProcessDefaultCpuSetMasks": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Process, PGROUP_AFFINITY CpuSetMasks, USHORT CpuSetMaskCount",
+  "processthreadsapi.h"
+ ],
+ "SetProcessDefaultCpuSets": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Process, const ULONG* CpuSetIds, ULONG CpuSetIdCount",
+  "processthreadsapi.h"
+ ],
+ "SetProcessDefaultLayout": [
+  "user32",
+  "BOOL",
+  "DWORD dwDefaultLayout",
+  "winuser.h"
+ ],
+ "SetProcessDpiAwarenessContext": [
+  "user32",
+  "BOOL",
+  "DPI_AWARENESS_CONTEXT value",
+  "winuser.h"
+ ],
+ "SetProcessDynamicEHContinuationTargets": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Process, USHORT NumberOfTargets, PPROCESS_DYNAMIC_EH_CONTINUATION_TARGET Targets",
+  "processthreadsapi.h"
+ ],
+ "SetProcessDynamicEnforcedCetCompatibleRanges": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Process, USHORT NumberOfRanges, PPROCESS_DYNAMIC_ENFORCED_ADDRESS_RANGE Ranges",
+  "processthreadsapi.h"
+ ],
+ "SetProcessInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, PROCESS_INFORMATION_CLASS ProcessInformationClass, LPVOID ProcessInformation, DWORD ProcessInformationSize",
+  "processthreadsapi.h"
+ ],
+ "SetProcessMitigationPolicy": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PROCESS_MITIGATION_POLICY MitigationPolicy, PVOID lpBuffer, SIZE_T dwLength",
+  "processthreadsapi.h"
+ ],
+ "SetProcessPriorityBoost": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, BOOL bDisablePriorityBoost",
+  "processthreadsapi.h"
+ ],
+ "SetProcessRestrictionExemption": [
+  "user32",
+  "BOOL",
+  "BOOL fEnableExemption",
+  "winuser.h"
+ ],
+ "SetProcessShutdownParameters": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwLevel, DWORD dwFlags",
+  "processthreadsapi.h"
+ ],
+ "SetProcessWindowStation": [
+  "user32",
+  "BOOL",
+  "HWINSTA hWinSta",
+  "winuser.h"
+ ],
+ "SetPropA": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPCSTR lpString, HANDLE hData",
+  "winuser.h"
+ ],
+ "SetPropW": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPCWSTR lpString, HANDLE hData",
+  "winuser.h"
+ ],
+ "SetProtectedPolicy": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCGUID PolicyGuid, ULONG_PTR PolicyValue, PULONG_PTR OldPolicyValue",
+  "processthreadsapi.h"
+ ],
+ "SetRectEmpty": [
+  "user32",
+  "BOOL",
+  "LPRECT lprc",
+  "winuser.h"
+ ],
+ "SetServiceObjectSecurity": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, SECURITY_INFORMATION dwSecurityInformation, PSECURITY_DESCRIPTOR lpSecurityDescriptor",
+  "winsvc.h"
+ ],
+ "SetServiceStatus": [
+  "advapi32 sechost",
+  "BOOL",
+  "SERVICE_STATUS_HANDLE hServiceStatus, LPSERVICE_STATUS lpServiceStatus",
+  "winsvc.h"
+ ],
+ "SetStdHandle": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD nStdHandle, HANDLE hHandle",
+  "processenv.h"
+ ],
+ "SetStdHandleEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD nStdHandle, HANDLE hHandle, PHANDLE phPrevValue",
+  "processenv.h"
+ ],
+ "SetSystemCursor": [
+  "user32",
+  "BOOL",
+  "HCURSOR hcur, DWORD id",
+  "winuser.h"
+ ],
+ "SetSystemTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST SYSTEMTIME* lpSystemTime",
+  "sysinfoapi.h"
+ ],
+ "SetSystemTimeAdjustment": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwTimeAdjustment, BOOL bTimeAdjustmentDisabled",
+  "sysinfoapi.h"
+ ],
+ "SetSystemTimeAdjustmentPrecise": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD64 dwTimeAdjustment, BOOL bTimeAdjustmentDisabled",
+  "sysinfoapi.h"
+ ],
+ "SetThreadContext": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, CONST CONTEXT* lpContext",
+  "processthreadsapi.h"
+ ],
+ "SetThreadCursorCreationScaling": [
+  "user32",
+  "UINT",
+  "UINT cursorDpi",
+  "winuser.h"
+ ],
+ "SetThreadDescription": [
+  "kernel32 kernelbase",
+  "HRESULT",
+  "HANDLE hThread, PCWSTR lpThreadDescription",
+  "processthreadsapi.h"
+ ],
+ "SetThreadDesktop": [
+  "user32",
+  "BOOL",
+  "HDESK hDesktop",
+  "winuser.h"
+ ],
+ "SetThreadDpiAwarenessContext": [
+  "user32",
+  "DPI_AWARENESS_CONTEXT",
+  "DPI_AWARENESS_CONTEXT dpiContext",
+  "winuser.h"
+ ],
+ "SetThreadDpiHostingBehavior": [
+  "user32",
+  "DPI_HOSTING_BEHAVIOR",
+  "DPI_HOSTING_BEHAVIOR value",
+  "winuser.h"
+ ],
+ "SetThreadErrorMode": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwNewMode, LPDWORD lpOldMode",
+  "errhandlingapi.h"
+ ],
+ "SetThreadIdealProcessor": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hThread, DWORD dwIdealProcessor",
+  "processthreadsapi.h"
+ ],
+ "SetThreadIdealProcessorEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, PPROCESSOR_NUMBER lpIdealProcessor, PPROCESSOR_NUMBER lpPreviousIdealProcessor",
+  "processthreadsapi.h"
+ ],
+ "SetThreadInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, THREAD_INFORMATION_CLASS ThreadInformationClass, LPVOID ThreadInformation, DWORD ThreadInformationSize",
+  "processthreadsapi.h"
+ ],
+ "SetThreadPriorityBoost": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, BOOL bDisablePriorityBoost",
+  "processthreadsapi.h"
+ ],
+ "SetThreadSelectedCpuSetMasks": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Thread, PGROUP_AFFINITY CpuSetMasks, USHORT CpuSetMaskCount",
+  "processthreadsapi.h"
+ ],
+ "SetThreadSelectedCpuSets": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE Thread, const ULONG* CpuSetIds, ULONG CpuSetIdCount",
+  "processthreadsapi.h"
+ ],
+ "SetThreadStackGuarantee": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PULONG StackSizeInBytes",
+  "processthreadsapi.h"
+ ],
+ "SetThreadToken": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PHANDLE Thread, HANDLE Token",
+  "processthreadsapi.h"
+ ],
+ "SetTimeZoneInformation": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST TIME_ZONE_INFORMATION* lpTimeZoneInformation",
+  "timezoneapi.h"
+ ],
+ "SetTimer": [
+  "user32",
+  "UINT_PTR",
+  "HWND hWnd, UINT_PTR nIDEvent, UINT uElapse, TIMERPROC lpTimerFunc",
+  "winuser.h"
+ ],
+ "SetUnhandledExceptionFilter": [
+  "kernel32 kernelbase",
+  "LPTOP_LEVEL_EXCEPTION_FILTER",
+  "LPTOP_LEVEL_EXCEPTION_FILTER lpTopLevelExceptionFilter",
+  "errhandlingapi.h"
+ ],
+ "SetUserObjectSecurity": [
+  "user32",
+  "BOOL",
+  "HANDLE hObj, PSECURITY_INFORMATION pSIRequested, PSECURITY_DESCRIPTOR pSID",
+  "winuser.h"
+ ],
+ "SetWaitableTimer": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hTimer, const LARGE_INTEGER* lpDueTime, LONG lPeriod, PTIMERAPCROUTINE pfnCompletionRoutine, LPVOID lpArgToCompletionRoutine, BOOL fResume",
+  "synchapi.h"
+ ],
+ "SetWaitableTimerEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hTimer, const LARGE_INTEGER* lpDueTime, LONG lPeriod, PTIMERAPCROUTINE pfnCompletionRoutine, LPVOID lpArgToCompletionRoutine, PREASON_CONTEXT WakeContext, ULONG TolerableDelay",
+  "synchapi.h"
+ ],
+ "SetWinEventHook": [
+  "user32",
+  "HWINEVENTHOOK",
+  "DWORD eventMin, DWORD eventMax, HMODULE hmodWinEventProc, WINEVENTPROC pfnWinEventProc, DWORD idProcess, DWORD idThread, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "SetWindowDisplayAffinity": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, DWORD dwAffinity",
+  "winuser.h"
+ ],
+ "SetWindowFeedbackSetting": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, FEEDBACK_TYPE feedback, DWORD dwFlags, UINT32 size, CONST VOID* configuration",
+  "winuser.h"
+ ],
+ "SetWindowPlacement": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, CONST WINDOWPLACEMENT *lpwndpl",
+  "winuser.h"
+ ],
+ "SetWindowTextA": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPCSTR lpString",
+  "winuser.h"
+ ],
+ "SetWindowTextW": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPCWSTR lpString",
+  "winuser.h"
+ ],
+ "ShowCaret": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "ShowOwnedPopups": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, BOOL fShow",
+  "winuser.h"
+ ],
+ "ShutdownBlockReasonCreate": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPCWSTR pwszReason",
+  "winuser.h"
+ ],
+ "ShutdownBlockReasonDestroy": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "ShutdownBlockReasonQuery": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, LPWSTR pwszBuff, DWORD *pcchBuff",
+  "winuser.h"
+ ],
+ "SignalObjectAndWait": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hObjectToSignal, HANDLE hObjectToWaitOn, DWORD dwMilliseconds, BOOL bAlertable",
+  "synchapi.h"
+ ],
+ "SizeofResource": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HMODULE hModule, HRSRC hResInfo",
+  "libloaderapi.h"
+ ],
+ "SkipPointerFrameMessages": [
+  "user32",
+  "BOOL",
+  "UINT32 pointerId",
+  "winuser.h"
+ ],
+ "Sleep": [
+  "kernel32 kernelbase",
+  "VOID",
+  "DWORD dwMilliseconds",
+  "synchapi.h"
+ ],
+ "SleepConditionVariableCS": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PCONDITION_VARIABLE ConditionVariable, PCRITICAL_SECTION CriticalSection, DWORD dwMilliseconds",
+  "synchapi.h"
+ ],
+ "SleepConditionVariableSRW": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "PCONDITION_VARIABLE ConditionVariable, PSRWLOCK SRWLock, DWORD dwMilliseconds, ULONG Flags",
+  "synchapi.h"
+ ],
+ "SleepEx": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD dwMilliseconds, BOOL bAlertable",
+  "synchapi.h"
+ ],
+ "SoundSentry": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "StartServiceA": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwNumServiceArgs, LPCSTR *lpServiceArgVectors",
+  "winsvc.h"
+ ],
+ "StartServiceCtrlDispatcherA": [
+  "advapi32 sechost",
+  "BOOL",
+  "CONST SERVICE_TABLE_ENTRYA *lpServiceStartTable",
+  "winsvc.h"
+ ],
+ "StartServiceCtrlDispatcherW": [
+  "advapi32 sechost",
+  "BOOL",
+  "CONST SERVICE_TABLE_ENTRYW *lpServiceStartTable",
+  "winsvc.h"
+ ],
+ "StartServiceW": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_HANDLE hService, DWORD dwNumServiceArgs, LPCWSTR *lpServiceArgVectors",
+  "winsvc.h"
+ ],
+ "SubscribeServiceChangeNotifications": [
+  "advapi32 sechost",
+  "DWORD",
+  "SC_HANDLE hService, SC_EVENT_TYPE eEventType, PSC_NOTIFICATION_CALLBACK pCallback, PVOID pCallbackContext, PSC_NOTIFICATION_REGISTRATION* pSubscription",
+  "winsvc.h"
+ ],
+ "SubtractRect": [
+  "user32",
+  "BOOL",
+  "LPRECT lprcDst, CONST RECT *lprcSrc1, CONST RECT *lprcSrc2",
+  "winuser.h"
+ ],
+ "SuspendThread": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hThread",
+  "processthreadsapi.h"
+ ],
+ "SwapMouseButton": [
+  "user32",
+  "BOOL",
+  "BOOL fSwap",
+  "winuser.h"
+ ],
+ "SwitchDesktop": [
+  "user32",
+  "BOOL",
+  "HDESK hDesktop",
+  "winuser.h"
+ ],
+ "SwitchToThisWindow": [
+  "user32",
+  "VOID",
+  "HWND hwnd, BOOL fUnknown",
+  "winuser.h"
+ ],
+ "SwitchToThread": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "",
+  "processthreadsapi.h"
+ ],
+ "SystemParametersInfoA": [
+  "user32",
+  "BOOL",
+  "UINT uiAction, UINT uiParam, PVOID pvParam, UINT fWinIni",
+  "winuser.h"
+ ],
+ "SystemParametersInfoForDpi": [
+  "user32",
+  "BOOL",
+  "UINT uiAction, UINT uiParam, PVOID pvParam, UINT fWinIni, UINT dpi",
+  "winuser.h"
+ ],
+ "SystemParametersInfoW": [
+  "user32",
+  "BOOL",
+  "UINT uiAction, UINT uiParam, PVOID pvParam, UINT fWinIni",
+  "winuser.h"
+ ],
+ "SystemTimeToFileTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST SYSTEMTIME* lpSystemTime, LPFILETIME lpFileTime",
+  "timezoneapi.h"
+ ],
+ "SystemTimeToTzSpecificLocalTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST TIME_ZONE_INFORMATION* lpTimeZoneInformation, CONST SYSTEMTIME* lpUniversalTime, LPSYSTEMTIME lpLocalTime",
+  "timezoneapi.h"
+ ],
+ "SystemTimeToTzSpecificLocalTimeEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST DYNAMIC_TIME_ZONE_INFORMATION* lpTimeZoneInformation, CONST SYSTEMTIME* lpUniversalTime, LPSYSTEMTIME lpLocalTime",
+  "timezoneapi.h"
+ ],
+ "TerminateProcess": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hProcess, UINT uExitCode",
+  "processthreadsapi.h"
+ ],
+ "TerminateProcessOnMemoryExhaustion": [
+  "kernel32 kernelbase",
+  "VOID",
+  "SIZE_T FailedAllocationSize",
+  "errhandlingapi.h"
+ ],
+ "TerminateThread": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hThread, DWORD dwExitCode",
+  "processthreadsapi.h"
+ ],
+ "TlsAlloc": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "",
+  "processthreadsapi.h"
+ ],
+ "TlsFree": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwTlsIndex",
+  "processthreadsapi.h"
+ ],
+ "TlsGetValue": [
+  "kernel32 kernelbase",
+  "LPVOID",
+  "DWORD dwTlsIndex",
+  "processthreadsapi.h"
+ ],
+ "TlsGetValue2": [
+  "kernel32 kernelbase",
+  "LPVOID",
+  "DWORD dwTlsIndex",
+  "processthreadsapi.h"
+ ],
+ "TlsSetValue": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "DWORD dwTlsIndex, LPVOID lpTlsValue",
+  "processthreadsapi.h"
+ ],
+ "TrackMouseEvent": [
+  "user32",
+  "BOOL",
+  "LPTRACKMOUSEEVENT lpEventTrack",
+  "winuser.h"
+ ],
+ "TranslateMDISysAccel": [
+  "user32",
+  "BOOL",
+  "HWND hWndClient, LPMSG lpMsg",
+  "winuser.h"
+ ],
+ "TranslateMessage": [
+  "user32",
+  "BOOL",
+  "CONST MSG *lpMsg",
+  "winuser.h"
+ ],
+ "TryAcquireSRWLockExclusive": [
+  "kernel32 kernelbase",
+  "BOOLEAN",
+  "PSRWLOCK SRWLock",
+  "synchapi.h"
+ ],
+ "TryAcquireSRWLockShared": [
+  "kernel32 kernelbase",
+  "BOOLEAN",
+  "PSRWLOCK SRWLock",
+  "synchapi.h"
+ ],
+ "TryEnterCriticalSection": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPCRITICAL_SECTION lpCriticalSection",
+  "synchapi.h"
+ ],
+ "TzSpecificLocalTimeToSystemTime": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST TIME_ZONE_INFORMATION* lpTimeZoneInformation, CONST SYSTEMTIME* lpLocalTime, LPSYSTEMTIME lpUniversalTime",
+  "timezoneapi.h"
+ ],
+ "TzSpecificLocalTimeToSystemTimeEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "CONST DYNAMIC_TIME_ZONE_INFORMATION* lpTimeZoneInformation, CONST SYSTEMTIME* lpLocalTime, LPSYSTEMTIME lpUniversalTime",
+  "timezoneapi.h"
+ ],
+ "UnhookWinEvent": [
+  "user32",
+  "BOOL",
+  "HWINEVENTHOOK hWinEventHook",
+  "winuser.h"
+ ],
+ "UnhookWindowsHookEx": [
+  "user32",
+  "BOOL",
+  "HHOOK hhk",
+  "winuser.h"
+ ],
+ "UnionRect": [
+  "user32",
+  "BOOL",
+  "LPRECT lprcDst, CONST RECT *lprcSrc1, CONST RECT *lprcSrc2",
+  "winuser.h"
+ ],
+ "UnloadKeyboardLayout": [
+  "user32",
+  "BOOL",
+  "HKL hkl",
+  "winuser.h"
+ ],
+ "UnlockFile": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, DWORD dwFileOffsetLow, DWORD dwFileOffsetHigh, DWORD nNumberOfBytesToUnlockLow, DWORD nNumberOfBytesToUnlockHigh",
+  "fileapi.h"
+ ],
+ "UnlockFileEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, DWORD dwReserved, DWORD nNumberOfBytesToUnlockLow, DWORD nNumberOfBytesToUnlockHigh, LPOVERLAPPED lpOverlapped",
+  "fileapi.h"
+ ],
+ "UnlockServiceDatabase": [
+  "advapi32 sechost",
+  "BOOL",
+  "SC_LOCK ScLock",
+  "winsvc.h"
+ ],
+ "UnregisterClassA": [
+  "user32",
+  "BOOL",
+  "LPCSTR lpClassName, HINSTANCE hInstance",
+  "winuser.h"
+ ],
+ "UnregisterClassW": [
+  "user32",
+  "BOOL",
+  "LPCWSTR lpClassName, HINSTANCE hInstance",
+  "winuser.h"
+ ],
+ "UnregisterDeviceNotification": [
+  "user32",
+  "BOOL",
+  "HDEVNOTIFY Handle",
+  "winuser.h"
+ ],
+ "UnregisterPointerInputTarget": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, POINTER_INPUT_TYPE pointerType",
+  "winuser.h"
+ ],
+ "UnregisterPointerInputTargetEx": [
+  "user32",
+  "BOOL",
+  "HWND hwnd, POINTER_INPUT_TYPE pointerType",
+  "winuser.h"
+ ],
+ "UnregisterTouchWindow": [
+  "user32",
+  "BOOL",
+  "HWND hwnd",
+  "winuser.h"
+ ],
+ "UnsubscribeServiceChangeNotifications": [
+  "advapi32 sechost",
+  "VOID",
+  "PSC_NOTIFICATION_REGISTRATION pSubscription",
+  "winsvc.h"
+ ],
+ "UpdateLayeredWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, HDC hdcDst, POINT* pptDst, SIZE* psize, HDC hdcSrc, POINT* pptSrc, COLORREF crKey, BLENDFUNCTION* pblend, DWORD dwFlags",
+  "winuser.h"
+ ],
+ "UpdateLayeredWindowIndirect": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, const UPDATELAYEREDWINDOWINFO* pULWInfo",
+  "winuser.h"
+ ],
+ "UpdateProcThreadAttribute": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "LPPROC_THREAD_ATTRIBUTE_LIST lpAttributeList, DWORD dwFlags, DWORD_PTR Attribute, PVOID lpValue, SIZE_T cbSize, PVOID lpPreviousValue, PSIZE_T lpReturnSize",
+  "processthreadsapi.h"
+ ],
+ "UpdateWindow": [
+  "user32",
+  "BOOL",
+  "HWND hWnd",
+  "winuser.h"
+ ],
+ "UserHandleGrantAccess": [
+  "user32",
+  "BOOL",
+  "HANDLE hUserHandle, HANDLE hJob, BOOL bGrant",
+  "winuser.h"
+ ],
+ "ValidateRect": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, CONST RECT *lpRect",
+  "winuser.h"
+ ],
+ "ValidateRgn": [
+  "user32",
+  "BOOL",
+  "HWND hWnd, HRGN hRgn",
+  "winuser.h"
+ ],
+ "VkKeyScanA": [
+  "user32",
+  "SHORT",
+  "CHAR ch",
+  "winuser.h"
+ ],
+ "VkKeyScanExA": [
+  "user32",
+  "SHORT",
+  "CHAR ch, HKL dwhkl",
+  "winuser.h"
+ ],
+ "VkKeyScanExW": [
+  "user32",
+  "SHORT",
+  "WCHAR ch, HKL dwhkl",
+  "winuser.h"
+ ],
+ "VkKeyScanW": [
+  "user32",
+  "SHORT",
+  "WCHAR ch",
+  "winuser.h"
+ ],
+ "WaitForInputIdle": [
+  "user32",
+  "DWORD",
+  "HANDLE hProcess, DWORD dwMilliseconds",
+  "winuser.h"
+ ],
+ "WaitForMultipleObjects": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD nCount, CONST HANDLE* lpHandles, BOOL bWaitAll, DWORD dwMilliseconds",
+  "synchapi.h"
+ ],
+ "WaitForMultipleObjectsEx": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "DWORD nCount, CONST HANDLE* lpHandles, BOOL bWaitAll, DWORD dwMilliseconds, BOOL bAlertable",
+  "synchapi.h"
+ ],
+ "WaitForSingleObject": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hHandle, DWORD dwMilliseconds",
+  "synchapi.h"
+ ],
+ "WaitForSingleObjectEx": [
+  "kernel32 kernelbase",
+  "DWORD",
+  "HANDLE hHandle, DWORD dwMilliseconds, BOOL bAlertable",
+  "synchapi.h"
+ ],
+ "WaitMessage": [
+  "user32",
+  "BOOL",
+  "",
+  "winuser.h"
+ ],
+ "WaitServiceState": [
+  "advapi32 sechost",
+  "DWORD",
+  "SC_HANDLE hService, DWORD dwNotify, DWORD dwTimeout, HANDLE hCancelEvent",
+  "winsvc.h"
+ ],
+ "WakeAllConditionVariable": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PCONDITION_VARIABLE ConditionVariable",
+  "synchapi.h"
+ ],
+ "WakeByAddressAll": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PVOID Address",
+  "synchapi.h"
+ ],
+ "WakeByAddressSingle": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PVOID Address",
+  "synchapi.h"
+ ],
+ "WakeConditionVariable": [
+  "kernel32 kernelbase",
+  "VOID",
+  "PCONDITION_VARIABLE ConditionVariable",
+  "synchapi.h"
+ ],
+ "WinHelpA": [
+  "user32",
+  "BOOL",
+  "HWND hWndMain, LPCSTR lpszHelp, UINT uCommand, ULONG_PTR dwData",
+  "winuser.h"
+ ],
+ "WinHelpW": [
+  "user32",
+  "BOOL",
+  "HWND hWndMain, LPCWSTR lpszHelp, UINT uCommand, ULONG_PTR dwData",
+  "winuser.h"
+ ],
+ "WindowFromDC": [
+  "user32",
+  "HWND",
+  "HDC hDC",
+  "winuser.h"
+ ],
+ "WindowFromPhysicalPoint": [
+  "user32",
+  "HWND",
+  "POINT Point",
+  "winuser.h"
+ ],
+ "WindowFromPoint": [
+  "user32",
+  "HWND",
+  "POINT Point",
+  "winuser.h"
+ ],
+ "WriteFile": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LPCVOID lpBuffer, DWORD nNumberOfBytesToWrite, LPDWORD lpNumberOfBytesWritten, LPOVERLAPPED lpOverlapped",
+  "fileapi.h"
+ ],
+ "WriteFileEx": [
+  "kernel32 kernelbase",
+  "BOOL",
+  "HANDLE hFile, LPCVOID lpBuffer, DWORD nNumberOfBytesToWrite, LPOVERLAPPED lpOverlapped, LPOVERLAPPED_COMPLETION_ROUTINE lpCompletionRoutine",
+  "fileapi.h"
+ ],
+ "keybd_event": [
+  "user32",
+  "VOID",
+  "BYTE bVk, BYTE bScan, DWORD dwFlags, ULONG_PTR dwExtraInfo",
+  "winuser.h"
+ ],
+ "mouse_event": [
+  "user32",
+  "VOID",
+  "DWORD dwFlags, DWORD dx, DWORD dy, DWORD dwData, ULONG_PTR dwExtraInfo",
+  "winuser.h"
+ ]
+}

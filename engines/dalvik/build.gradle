@@ -1,0 +1,14 @@
+plugins { id 'java' }
+repositories { mavenCentral(); google() }
+dependencies {
+    implementation 'io.github.skylot:jadx-core:1.5.2'
+    implementation 'io.github.skylot:jadx-dex-input:1.5.2'
+    runtimeOnly 'org.slf4j:slf4j-nop:2.0.16'
+}
+tasks.withType(JavaCompile).configureEach { options.release=17 }
+tasks.register('bundle',Copy) {
+    from jar
+    from configurations.runtimeClasspath
+    into '../../build/engines/dex'
+}
+

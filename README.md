@@ -1,213 +1,85 @@
+<p align="center"><img src="assets/skull.png" width="92" alt="EREVOS skull"></p>
+<h1 align="center">EREVOS</h1>
+<p align="center"><strong>Static analysis and reverse engineering for Windows x64</strong></p>
 <p align="center">
-  <img src="assets/logo.jpeg" alt="" width="780"/>
+  <a href="https://github.com/nkranidiotis/Erevos/releases/tag/v3.0.0-beta.1">Download the beta</a> ·
+  <a href="WORKBENCH.md">Workbench</a> ·
+  <a href="ANALYST.md">CLI and SDK</a> ·
+  <a href="EXTERNAL_AI.md">MCP tools</a> ·
+  <a href="CHANGELOG.md">Release notes</a>
 </p>
 
-# Erevos
+![EREVOS showing a six-case switch next to the instructions and file metadata](docs/screens/workspace.png)
 
-**Static PE Disassembler & Forensic Analysis Toolkit**
+EREVOS lets you follow a finding from a file offset to the instructions that reference it. Select a line of inferred C to inspect the corresponding assembly and bytes. Open **Explain** to see how the function uses a value, where the evidence came from and what remains uncertain.
 
-Erevos is a Python desktop application for static analysis of Windows PE
-executables. It is built for investigators, reverse engineers, and malware
-analysts who need to triage a sample, extract forensic artifacts, and produce
-a chain-of-custody-ready report in minutes rather than hours.
+## Get started
 
-It pairs a Capstone-powered disassembler with a layered intelligence pipeline
-that goes well beyond raw bytes: function profiling, call-graph and CFG
-analytics, data-flow insights, API semantics, behavior-pattern detection, a
-threat narrative with extracted IoCs, and per-sample session persistence so
-that analyst work (renames, comments, labels, bookmarks) survives across runs.
+1. Download **Erevos-3.0.0-beta.1-win-x64.zip** and **SHA256SUMS.txt** from the [release page](https://github.com/nkranidiotis/Erevos/releases/tag/v3.0.0-beta.1). The beta is unsigned. Compare the ZIP hash before extracting.
+2. Extract the entire folder and run **Erevos.exe**. Keep the adjacent folders in place. The desktop needs no Python installation. Java 17+ is required for optional DEX source reconstruction.
+3. Press **Ctrl+O** and choose a file. Start with a known test binary. Use an isolated analysis environment for untrusted inputs.
+4. Select a function, press **Ctrl+E** and follow a row back to its instruction. Use **Ctrl+P** for commands, **Ctrl+G** for an address and **F11** to expand the active pane.
 
----
-
-## 🧭 The workspace
-
-Erevos opens on a five-page workspace. Every page is wired to the same live
-analysis pipeline — switching pages never reruns work.
-
-### Dashboard
-
-File metadata, risk gauge, classification, live call-graph preview (click to
-inspect, double-click to open), behavior patterns, threat-narrative snapshot,
-and key counters (functions, strings, imports, xrefs, sections).
-
-<p align="center"><img src="assets/dashboard.png" alt="Dashboard"/></p>
-
-### Erevos View
-
-Searchable function list with rich filters (renamed / commented / bookmarked
-/ suspicious-API / inbound-xref count / referenced string), zoomable function
-box, full disassembly view, and a function-intelligence panel with behavioral
-summary, suggested name, and risk indicators.
-
-<p align="center"><img src="assets/erevos-view.png" alt="Erevos View"/></p>
-
-### Analysis
-
-Function-centric drill-in with disassembly, CFG mini-graph, risk gauge, key
-indicators, strings referenced by the function, and a data-flow summary (API
-argument insights, string flows, memory writes, network endpoints).
-
-<p align="center"><img src="assets/Analysis-tab.png" alt="Analysis"/></p>
-
-### Hex
-
-Three-column layout: PE section list (click to jump), hex dump with optional
-highlighting for strings / API IAT slots / jump targets, and a decoded-view
-card that interprets the bytes under the cursor (instruction type, target,
-resolved symbol, description).
-
-<p align="center"><img src="assets/hex-tab.png" alt="Hex"/></p>
-
-### CFG
-
-Three-column layout: overview / legend / complexity metrics (cyclomatic,
-loops, dead-code blocks, suspicious indicators), interactive bezier-edge
-graph with arrowheads and BFS layout, and a node-info panel with per-block
-instruction preview, predecessors/successors, and call count. Includes a
-live minimap and PNG export.
-
-<p align="center"><img src="assets/cfg-tab.png" alt="CFG"/></p>
-
----
-
-## 🧠 Intelligence pipeline
-
-All of the following run automatically when a sample is loaded:
-
-- **Function discovery** from exports, entry point, and prologue scanning.
-- **Cross-references** — code, string, and API references with confidence
-  labels.
-- **Function intelligence** — instruction count, basic-block estimate,
-  inbound/outbound xrefs, prologue/epilogue, calling-convention hint, stack
-  frame size, referenced strings, suspicious-API usage, risk indicators.
-- **Call-graph analysis** — hub detection, suspicious-edge marking, entry
-  reachability.
-- **CFG intelligence** — branch density, unresolved edges, loop / back-edge
-  hints, unreachable-block hints, opaque-predicate candidates.
-- **Naming intelligence** — high-confidence suggested function names you can
-  apply individually or in bulk.
-- **Data-flow** — per-function API argument insights, string flows
-  (`"cmd.exe" -> CreateProcessA`), memory-write hints, network endpoints.
-- **API semantics** — interpreted arguments and capability tags for
-  high-value calls.
-- **Behavior patterns** — multi-function pattern detection (persistence,
-  injection, lateral movement, etc.) with evidence chains and confidence.
-- **Threat narrative** — capability summary, execution-flow summary, key
-  functions with rationale, and an IoC roll-up: URLs, IPs, file paths,
-  mutexes, relevant API usage.
-
----
-
-## 📝 Forensic reporting
-
-Click **Generate Forensic Report** and Erevos asks for the chain-of-custody
-fields before writing anything:
-
-- **Examiner (Analyst)** — required.
-- **Case number** — optional, free text.
-- **Notes** — multi-line free-text block for context, hypothesis, tooling
-  versions, etc.
-
-The resulting HTML report embeds the full intelligence pipeline output along
-with file hashes (SHA-256, MD5), entry point, section table, imports/exports,
-strings, risk scoring, packer heuristics, and every analyst artifact
-(renames, comments, labels, bookmarks). Disassembly is also exportable as
-plain `.txt`.
-
-📄 **See a sample report:** [Github Report Sample.pdf](<Github Report Sample.pdf>)
-
----
-
-## ⚙️ Analyst-friendly UX
-
-- Drag-and-drop a PE onto the window to load it.
-- Background-threaded loader keeps the GUI responsive — twelve weighted
-  phases with a Cancel button that actually aborts work.
-- Per-page console with bounded scrollback.
-- Right-click any address to add a comment, label, bookmark, or jump to
-  xrefs.
-- Per-sample session is saved automatically next to the sample's hash; all
-  your work returns the next time you open the same binary.
-- Crash log and auto-rotating diagnostic log at
-  `%LOCALAPPDATA%\Erevos\logs\erevos.log` (Python-level traceback in
-  `crash-*.log` if anything ever goes sideways).
-
----
-
-## 🚀 Installation
-
-Requires **Python 3.10 or newer** and a working PyQt6 stack.
-
-```bash
-git clone https://github.com/nkranidiotis/Erevos.git
-cd Erevos
-pip install -r requirements.txt
-python main.py
+```powershell
+Get-FileHash .\Erevos-3.0.0-beta.1-win-x64.zip -Algorithm SHA256
 ```
 
-Dependencies are pinned in `requirements.txt`:
+## From file to evidence
 
-- `pefile` — PE parsing
-- `capstone` — disassembly engine
-- `pyqt6` — GUI framework
-- `graphviz`, `pydot` — CFG export plumbing
-- `jinja2` — HTML report templating
-- `weasyprint` — optional PDF report rendering
+| Question | Where to look |
+|---|---|
+| What does this function return? | Synchronized disassembly, C-like pseudocode and control-flow graph |
+| Where did this argument originate? | Evidence graph, register definitions and cross-function bindings |
+| Does this string have a code reference? | Triage, strings, cross-references and indexed call paths |
+| What changed between samples? | Function fingerprints, matched functions and side-by-side differences |
+| Which findings need review? | YARA hit offsets, inferred capabilities and MITRE ATT&CK candidates |
+| How can I share my conclusions? | Case notebook, HTML reports, PDF briefs and structured JSON |
 
----
+### Explore the workspace
 
-## 📁 Repository layout
+| [Decompiler](docs/screens/decompiler.png) | [Control flow](docs/screens/graph.png) |
+|---|---|
+| ![Recovered structure and array access](docs/screens/decompiler.png) | ![Function graph](docs/screens/graph.png) |
+| [Static intelligence](docs/screens/intelligence.png) | [Android inventory](docs/screens/android.png) |
+| ![Evidence for a training input](docs/screens/intelligence.png) | ![APK analysis](docs/screens/android.png) |
 
+[Start screen](docs/screens/start.png) · [Evidence graph](docs/screens/evidence.png) · [YARA](docs/screens/yara.png) · [ATT&CK](docs/screens/attack.png)
+
+All screenshots show the application with synthetic fixtures. A string, an import or a rule match alone does not establish runtime activity.
+
+## Coverage and limits
+
+- **Native** — PE, ELF and Mach-O. Architecture and instruction coverage varies. Register and stack SSA are strongest on x86/x64. Selected ARM and AArch64 inputs have separate lifts.
+- **Managed and Android** — .NET source viewing through ILSpy and Android inventory for APK/DEX with an optional JADX reader.
+- **Analysis** — local static inspection and imported trace review. Indirect calls, packed code, ambiguous types and partial indexes can leave gaps. Verify inferred C against the listing.
+- **Automation** — [headless CLI and Python SDK](ANALYST.md), [SQL queries](PLUGINS.md) and [shared type libraries](TYPES.md).
+
+## Optional external agents
+
+**Plugins → AI researcher session** exposes 13 MCP tools for an explicitly selected set of files. A client can request sequential batch reports, compare two samples, navigate a function or scan a reviewed rule. Stop the session from the desktop to revoke access.
+
+For smaller disclosures, use **External AI and MCP** to review and export a fixed snapshot. It exposes eight read-only queries. Models run outside EREVOS. A remote provider may receive anything shared with the client, including strings and inferred code in live mode.
+
+See the [integration guide](EXTERNAL_AI.md) for OpenCode, Claude Code, local Ollama and the private HTTP endpoint for ChatGPT. The ChatGPT tunnel and account connection require separate setup.
+
+## Run from source
+
+Use a Windows x64 Python environment. The release was built with Python 3.10, PyQt6 6.11 and PyInstaller 6.21.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe main.py
 ```
-erevos/
-├── main.py                 entry point (splash -> MainWindow)
-├── requirements.txt
-├── core/
-│   ├── app.py              backward-compat shim (re-exports MainWindow)
-│   ├── pedisasm.py         Capstone + pefile backend
-│   ├── splash.py           splash screen
-│   ├── diagnostics.py      crash log + stdout/stderr capture
-│   ├── templates/          HTML report templates
-│   ├── ui/
-│   │   ├── main_window.py  MainWindow + all 5 pages
-│   │   ├── loader.py       PELoaderThread (QThread background loader)
-│   │   ├── styles.py       theme constants + QSS
-│   │   ├── widgets.py      Card / RiskGauge / CallGraphWidget / MiniMap / ...
-│   │   ├── views.py        FunctionBoxView, CfgGraphView
-│   │   ├── topbar.py       top navigation bar + view router
-│   │   └── dashboard.py    Dashboard page
-│   └── modules/            analysis modules (one file per intel layer)
-├── ui/
-│   ├── styles.qss
-│   └── logo.png
-├── tests/                  unit tests for the analysis modules
-└── assets/                 screenshots and icons
-```
 
----
+For the full Windows package, activate the environment, install PyInstaller and run `.\build.ps1 -RebuildEngines`. The reader build uses .NET SDK 10, JDK 17+ and Gradle. See [distribution and source details](DISTRIBUTION.md).
 
-## 🗺️ Roadmap
+## Feedback
 
-- YARA / Sigma rule generation from extracted IoCs and behavior patterns.
-- STIX 2.1 / MISP export of the IoC bundle.
-- Batch / headless mode (`erevos-batch --input <dir> --output <dir>`) for
-  bulk triage.
-- Diff view across two samples for malware family tracking.
-- Plugin SDK for custom analysis modules and signatures.
-- Optional cloud sync for case files (opt-in).
+This is a public beta. [Report an issue](https://github.com/nkranidiotis/Erevos/issues) with the version, architecture, expected behavior and a minimal safe reproduction. Keep live samples, credentials, private paths and sensitive case data out of public issues.
 
----
-
-## About
-
-- **Author:** Nikolaos Kranidiotis
-- **Website:** [osec.gr](https://osec.gr)
-- **Contact:** erevos@osec.gr
-- **Version:** 0.2
-
----
+Next priorities include broader compiler coverage, independent decompiler validation and clean-machine packaging tests.
 
 ## License
 
-Erevos is distributed for **forensic and research purposes only**. Any
-malicious use is strictly prohibited. See `LICENSE` for the full terms.
+The project's original source retains the [MIT license](LICENSE). The combined desktop distribution with GPL PyQt6 is provided under GPLv3. Third-party components retain their respective licenses. See [distribution details](DISTRIBUTION.md).
