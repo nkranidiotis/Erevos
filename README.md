@@ -3,6 +3,7 @@
 <p align="center"><strong>Static analysis and reverse engineering for Windows x64</strong></p>
 <p align="center">
   <a href="https://github.com/nkranidiotis/Erevos/releases/tag/v3.0.0-beta.1">Download the beta</a> ·
+  <a href="docs/EREVOS-3-User-Guide.pdf">User guide (PDF)</a> ·
   <a href="WORKBENCH.md">Workbench</a> ·
   <a href="ANALYST.md">CLI and SDK</a> ·
   <a href="EXTERNAL_AI.md">MCP tools</a> ·
@@ -23,6 +24,18 @@ EREVOS lets you follow a finding from a file offset to the instructions that ref
 ```powershell
 Get-FileHash .\Erevos-3.0.0-beta.1-win-x64.zip -Algorithm SHA256
 ```
+
+## Illustrated user guide
+
+[Open the 16-page PDF](docs/EREVOS-3-User-Guide.pdf) · [Download a copy](https://raw.githubusercontent.com/nkranidiotis/Erevos/main/docs/EREVOS-3-User-Guide.pdf)
+
+Follow the screenshots to navigate the workspace, trace values, compare builds and export your findings. The last page doubles as a keyboard shortcut reference.
+
+<p align="center">
+  <a href="docs/EREVOS-3-User-Guide.pdf">
+    <img src="docs/screens/user-guide-cover.png" width="360" alt="EREVOS 3 practical user guide. Open the 16-page PDF.">
+  </a>
+</p>
 
 ## From file to evidence
 
