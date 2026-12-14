@@ -50,3 +50,29 @@ def test_limited():
     result=analyze(PEImage(data,"many"),())
     assert result["limited"] and len(result["rows"])==MAX_ROWS
 
+
+
+def test_versions_are_not_ipv4_findings():
+    for text in ("6.0.0.0", "System.Core, Version=6.0.0.0, Culture=neutral",
+                 'version="6.1.2.3"', '{"fileVersion": "1.2.3.4"}',
+                 "Product Version: 2.4.1.7", "assemblyVersion('3.2.1.0')"):
+        assert not list(indicators(text,0,"ascii")),text
+
+
+def test_address_context_and_offsets_survive_version_filter():
+    text="Version=6.0.0.0; host=6.0.0.0:443"
+    hits=list(indicators(text,100,"utf-16le"))
+    assert [(h.kind,h.value,h.offset) for h in hits]==[("IPv4","6.0.0.0",100+2*text.rindex("6.0.0.0"))]
+    for text in ("6.0.0.0/8","6.0.0.0:80","IP: 6.0.0.0","0.0.0.0","127.0.0.1",
+                 "192.0.2.0","10.0.0.0/8","1.2.3.4","server=6.0.0.0"):
+        assert [h.kind for h in indicators(text,0,"ascii")]==["IPv4"],text
+    assert [h.kind for h in indicators("https://6.0.0.0/docs",0,"ascii")]==["URL"]
+
+
+def test_version_filter_across_encoded_and_plain_strings():
+    from erevos.triage import decoded
+    assert not list(decoded(b"Version=6.2.3.4".hex(),0,"ascii"))
+    data=(fixture().data+b"\0"+"6.0.0.0".encode("utf-16le")
+          +b"\0\0Version=1.2.3.4\0" + b"192.0.2.8")
+    hits=analyze(PEImage(data,"versions.dll"),())["rows"]
+    assert [h.value for h in hits if h.kind=="IPv4"]==["192.0.2.8"]

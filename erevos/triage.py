@@ -34,6 +34,24 @@ class Finding:
         return (self.group,self.kind,self.value,self.context,str(self.count),hex(self.offset))
 
 
+# Version metadata and IP literals share the same four-octet syntax.
+# Match only the adjacent field so one label cannot mask later endpoints.
+_FIELD_END = r"""[\s"'=:([_-]*\Z"""
+_VERSION_FIELD = re.compile(
+    r"\b(?:(?:file|product|assembly|runtime|target|minimum|os)[ _-]*)?"
+    r"(?:version|ver\.?|build|revision)" + _FIELD_END, re.I | re.ASCII)
+
+def _version_literal(text, match, address):
+    before=text[max(0,match.start()-80):match.start()]
+    if _VERSION_FIELD.search(before):
+        return True
+    # A standalone major.0.0.0 is a common assembly version. Preserve
+    # 0.0.0.0 and values embedded in hosts, ports or network prefixes.
+    if not address.packed[0] or address.packed[1:]!=b"\0\0\0":
+        return False
+    return len(text)<=80 and text.strip(" \t\r\n\"'()[]")==match[0]
+
+
 def indicators(text,start,encoding):
     stride=2 if encoding=="utf-16le" else 1
     for m in NETWORK.finditer(text):
@@ -41,7 +59,8 @@ def indicators(text,start,encoding):
         value=m.group().rstrip(".,;)] ")
         try:
             if kind=="IPv4":
-                IPv4Address(value)
+                if _version_literal(text,m,IPv4Address(value)):
+                    continue
             if kind=="URL":
                 parsed=urlsplit(value)
                 if not parsed.hostname:
